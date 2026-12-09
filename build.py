@@ -215,6 +215,66 @@ paras=[
 "Salah satu poin krusial adalah penilaian perilaku terpidana selama masa percobaan 10 tahun. Terpidana mati berpeluang mendapatkan perubahan pidana menjadi penjara seumur hidup apabila menunjukkan sikap dan perbuatan terpuji selama masa percobaan tersebut, menurut laporan pembahasan panja.",
 "RUU ini disebut menjadi tindak lanjut Pasal 102 KUHP baru dan menggantikan aturan lama dari era 1964. Setelah disetujui di tingkat komisi, RUU dijadwalkan memasuki pembicaraan tingkat II pada rapat paripurna DPR terdekat, yang direncanakan pada pembukaan masa persidangan berikutnya, 7 Januari 2027. Persetujuan tingkat I ini belum menjadikannya undang-undang."],
 sources=[("AFU.id - Komisi III DPR Setujui RUU Pidana Mati ke Paripurna","https://afu.id/hukum-kriminal/komisi-iii-dpr-setujui-ruu-pidana-mati-ke-paripurna-ini-enam-poin-krusial-yang-diatur-di-dalamnya"),("Owrite - Komisi III dan Pemerintah Sepakat RUU Tata Cara Pelaksanaan Pidana Mati Dibawa ke Paripurna","https://www.owrite.id/politik/2026/12/09/komisi-iii-dan-pemerintah-sepakat-ruu-tata-cara-pelaksanaan-pidana-mati-dibawa-ke-paripurna/")]),
+dict(slug="prabowo-tegang-menanti-wapres-terpilih-11-desember-2026",cat="Politik",color="#7c3aed",
+title="Prabowo Mengaku Ikut Tegang Menanti Wapres Terpilih di Sidang MPR 11 Desember",
+desc="Presiden Prabowo mengaku ikut tegang menanti siapa wakil presiden terpilih antara Sugiono dan Andi Amran Sulaiman pada Sidang Paripurna MPR Jumat 11 Desember 2026.",
+paras=[
+"Presiden Prabowo Subianto mengaku ikut merasakan ketegangan menanti sosok yang akan resmi mendampinginya sebagai Wakil Presiden RI untuk sisa masa jabatan 2024-2029. Pernyataan bernada kelakar itu disampaikan Prabowo di sela sambutan peresmian pabrik ekosistem baterai kendaraan listrik di Karawang, Jawa Barat, Rabu (9/12/2026), menurut laporan Investor Daily.",
+"Dalam sambutannya, Prabowo menyebut semua pihak sedang tegang menunggu dua hari lagi siapa yang menjadi wakil presiden, dan ia sendiri ikut tegang menanti siapa wakil presidennya. Ucapan tersebut disambut tawa dan tepuk tangan tamu undangan, menurut laporan media yang mengutip siaran Sekretariat Presiden.",
+"Keputusan itu akan ditentukan dalam Sidang Paripurna MPR RI pada Jumat (11/12/2026). Dua kandidat yang diusulkan Presiden adalah Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan Sugiono serta Menteri Pertanian Andi Amran Sulaiman.",
+"Pemilihan wakil presiden untuk sisa masa jabatan 2024-2029 merupakan tindak lanjut amanat Pasal 8 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang memberi kewenangan kepada MPR memilih satu dari dua calon yang diusulkan Presiden, menurut laporan media.",
+"Dalam kesempatan yang sama, Prabowo juga menyampaikan dirinya lebih memilih menghadiri peresmian proyek yang sudah selesai ketimbang peletakan batu pertama, dan berharap agenda peletakan batu pertama ke depan dapat diserahkan kepada wakil presiden terpilih. Hasil resmi tetap menunggu sidang paripurna MPR pada Jumat mendatang."],
+sources=[("Investor Daily - Prabowo Mengaku Ikut Tegang Menanti Sosok Wapres Terpilih","https://investor.id/national/465105/prabowo-mengaku-ikut-tegang-menanti-sosok-wapres-terpilih"),("Holopis - Jelang Penetapan MPR soal Wapres, Prabowo: Saya Tegang","https://holopis.com/2026/12/09/jelang-penetapan-mpr-soal-wapres-prabowo-saya-tegang/")]),
+dict(slug="diskon-tarif-tol-30-persen-27-ruas-nataru-2026-2027",cat="Layanan",color="#0369a1",
+title="Diskon Tarif Tol 30 Persen di 27 Ruas saat Nataru, Ini Jadwal di Jawa dan Sumatra",
+desc="Pemerintah menyiapkan diskon tarif tol 30 persen di 27 ruas selama libur Natal 2026 dan Tahun Baru 2027; di Jawa berlaku 21-22 dan 28 Desember, di Sumatra 21-22 dan 29 Desember 2026.",
+paras=[
+"Pemerintah melalui Kementerian Pekerjaan Umum menyiapkan diskon tarif tol sebesar 30 persen di 27 ruas jalan tol selama periode libur Natal 2026 dan Tahun Baru 2027. Kebijakan ini tersebar di wilayah Jabodetabek, Trans Jawa, Non-Trans Jawa, dan Trans Sumatra, menurut keterangan Sekretariat Negara.",
+"Untuk wilayah Pulau Jawa, diskon berlaku pada 21-22 Desember 2026 dan 28 Desember 2026. Sementara itu, di wilayah Pulau Sumatra, diskon diberikan pada 21-22 Desember 2026 dan 29 Desember 2026, menurut pengumuman resmi Badan Pengatur Jalan Tol yang dikutip sejumlah media.",
+"Di koridor Trans Jawa, ruas yang masuk program antara lain Jakarta-Cikampek, Jalan Layang Sheikh Mohamed Bin Zayed, Cikampek-Palimanan khusus Golongan I, Palimanan-Kanci, Batang-Semarang, dan Semarang Seksi ABC. Ruas Kanci-Pejagan dan Pejagan-Pemalang menerapkan diskon satu arah: 21 Desember untuk arah Cikampek Utama menuju Kalikangkung, dan 28 Desember untuk arah sebaliknya.",
+"Sejumlah ruas Jabodetabek memiliki jadwal berbeda. Tol Cimanggis-Cibitung dan Kelapa Gading-Pulogebang memberikan diskon pada 25 Desember 2026 dan 1 Januari 2027, dengan ketentuan arah khusus untuk Cimanggis-Cibitung, menurut laporan NTV News.",
+"Diskon hanya berlaku untuk transaksi nontunai menggunakan uang elektronik, dan untuk perjalanan jarak jauh dari gerbang tol asal hingga gerbang tol tujuan di koridor Trans Jawa dan Trans Sumatra, menurut keterangan BPJT. Pengguna jalan disarankan memastikan saldo uang elektronik cukup dan memeriksa ketentuan ruas yang akan dilalui sebelum berangkat."],
+sources=[("Sekretariat Negara - Pemerintah Siapkan Diskon Tarif Tol 30 Persen di 27 Ruas saat Nataru","https://www.setneg.go.id/baca/index/pemerintah_siapkan_diskon_tarif_tol_30_persen_di_27_ruas_saat_nataru"),("NTV News - Jadwal Lengkap Diskon Tarif Tol 30 Persen saat Libur Nataru 2026/2027","https://www.ntvnews.id/news/01129803/jadwal-lengkap-diskon-tarif-tol-30-persen-saat-libur-nataru-20262027")]),
+dict(slug="bsu-2026-tetap-rp900-ribu-sisa-rp300-ribu-januari-2027",cat="Ekonomi",color="#047857",
+title="BSU 2026 Tetap Rp900 Ribu, Airlangga: Sisa Rp300 Ribu Cair Januari 2027",
+desc="Menko Perekonomian Airlangga Hartarto memastikan BSU 2026 tidak dipangkas dan tetap Rp900.000; Rp600.000 untuk November-Desember 2026 dan sisa Rp300.000 dicairkan Januari 2027.",
+paras=[
+"Menteri Koordinator Bidang Perekonomian Airlangga Hartarto memastikan Bantuan Subsidi Upah atau BSU 2026 tidak mengalami pemangkasan dan tetap sebesar Rp900.000 per pekerja. Penegasan itu disampaikan Airlangga di Kantor Kemenko Perekonomian pada Selasa (8/12/2026) dan dilaporkan sejumlah media ekonomi pada 9 Desember 2026.",
+"Menurut Airlangga, BSU dihitung Rp300.000 per bulan selama tiga bulan. Penyaluran sebesar Rp600.000 dilakukan untuk periode November-Desember 2026, sedangkan sisa Rp300.000 akan digeser dan diperkirakan cair pada Januari 2027 karena tahun anggaran 2026 segera berakhir.",
+"Sebelumnya, Kementerian Ketenagakerjaan menetapkan nominal BSU periode kuartal IV-2026 sebesar Rp600.000 per pekerja yang dibayarkan sekaligus, tertuang dalam Peraturan Menteri Ketenagakerjaan Nomor 18 Tahun 2026 yang ditetapkan pada 4 Desember 2026. Aturan itu belum memuat ketentuan penyaluran sisa Rp300.000 pada 2027, sehingga mekanisme dan dasar hukumnya masih ditunggu, menurut laporan AFU.id.",
+"BSU ditujukan bagi warga negara Indonesia peserta aktif BPJS Ketenagakerjaan hingga Agustus 2026 dengan batas upah tertentu, dan dikecualikan bagi aparatur sipil negara, prajurit TNI, dan anggota Polri, menurut ringkasan Fortune Indonesia.",
+"Penyaluran Rp600.000 diharapkan mulai dilakukan setelah 14 Desember 2026 melalui bank-bank Himpunan Bank Milik Negara dan PT Pos Indonesia bagi penerima tanpa rekening bank tersebut. Pekerja diimbau memantau laman resmi BSU Kemnaker dan waspada terhadap tautan palsu yang meminta biaya atau kode OTP."],
+sources=[("Fortune Indonesia - BSU 2026 Tetap Rp900 Ribu, Sisa Rp300 Ribu Cair 2027","https://www.fortuneidn.com/news/airlangga-tegaskan-bsu-2026-tetap-rp900-ribu-rp300-ribu-cair-januari-2027-00-6cmtl-d8skl8"),("Investor Daily - Airlangga Pastikan BSU Tetap Rp900.000, Sisa Rp300.000 Cair Januari 2027","https://investor.id/macroeconomy/464987/airlangga-pastikan-bsu-tetap-rp-900000-sisa-rp-300000-cair-januari-2027")]),
+dict(slug="mk-tolak-pembalut-bebas-ppn-9-desember-2026",cat="Nasional",color="#991b1b",
+title="MK Tolak Gugatan Pembalut Bebas PPN, Ini Alasan Majelis Hakim",
+desc="Mahkamah Konstitusi menolak permohonan agar pembalut dan produk sanitasi menstruasi dibebaskan dari PPN dalam putusan perkara 406/PUU-XXIV/2026, Rabu 9 Desember 2026.",
+paras=[
+"Mahkamah Konstitusi (MK) menolak permohonan pengujian Undang-Undang Nomor 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan yang meminta produk sanitasi menstruasi, termasuk pembalut, dimasukkan sebagai barang kebutuhan pokok bebas Pajak Pertambahan Nilai (PPN). Putusan perkara Nomor 406/PUU-XXIV/2026 itu dibacakan Ketua MK Suhartoyo di Jakarta pada Rabu (9/12/2026), menurut laporan sejumlah media.",
+"Permohonan tersebut diajukan Bernita Matondang terhadap Pasal 16B ayat (1a) huruf j angka 1 beserta penjelasannya dalam UU HPP. Pemohon menilai kebutuhan sanitasi menstruasi merupakan kebutuhan esensial perempuan yang berkaitan dengan hak dasar atas kesehatan.",
+"Dalam pertimbangannya, MK mengakui kebutuhan pokok dalam arti luas tidak hanya pangan, tetapi juga dapat mencakup sandang, bahan bakar, dan produk kebersihan termasuk sanitasi menstruasi. Namun, majelis menilai kebutuhan pokok nonpangan umumnya dihasilkan industri manufaktur dengan rantai nilai tambah lebih panjang.",
+"MK menyebut pembatasan barang kebutuhan pokok bebas PPN pada komoditas pangan diperlukan untuk menjaga netralitas sistem perpajakan dan kepastian hukum. Perluasan kategori tanpa batas yang jelas dinilai berpotensi menimbulkan ketidakpastian terhadap berbagai produk industri.",
+"Dengan putusan itu, ketentuan pembebasan PPN barang kebutuhan pokok tidak berubah dan pembalut tetap dikenai PPN sesuai aturan yang berlaku. MK juga menegaskan penentuan barang yang memperoleh fasilitas perpajakan merupakan kewenangan pembentuk undang-undang."],
+sources=[("AFU.id - Gugatan Pembalut Bebas Pajak Ditolak MK","https://afu.id/hukum-kriminal/gugatan-pembalut-bebas-pajak-ditolak-mk-hakim-khawatirkan-ketidakpastian-hukum-barang-industri"),("Sewaktu.id - MK Tolak Gugatan Pembebasan PPN Pembalut, Ini Alasannya","https://sewaktu.id/berita/mk-tolak-gugatan-pembebasan-ppn-pembalut-ini-alasannya")]),
+dict(slug="jambret-gunung-sahari-viral-tabrak-ojol-ditangkap",cat="Hukum",color="#7c2d12",
+title="Viral Jambret di Gunung Sahari Lawan Arus Tabrak Ojol, 2 Terduga Pelaku Ditangkap",
+desc="Dua terduga penjambret iPhone 18 Pro Max di Gunung Sahari, Jakarta Pusat, ditangkap setelah melawan arus dan menabrak pengemudi ojol, menurut Polres Metro Jakarta Pusat.",
+paras=[
+"Aksi penjambretan di kawasan Gunung Sahari, Jakarta Pusat, viral di media sosial setelah dua pria terduga pelaku dikejar warga dan polisi, melawan arus lalu lintas, lalu menabrak pengemudi ojek online (ojol). Peristiwa itu terjadi di sekitar lampu merah Gunung Sahari pada Selasa (8/12/2026) sekitar pukul 22.40 WIB, menurut laporan media yang mengutip Polres Metro Jakarta Pusat.",
+"Kasi Humas Polres Metro Jakarta Pusat Kompol Akhmadi membenarkan peristiwa tersebut merupakan kasus penjambretan. Dua pria yang diamankan berinisial HD (26) dan ES (28), diduga menjambret telepon genggam iPhone 18 Pro Max milik korban berinisial MIB.",
+"Menurut Akhmadi, korban berteriak meminta pertolongan sehingga anggota Unit Reserse Kriminal Polsek Sawah Besar yang sedang berpatroli di sekitar lokasi langsung melakukan pengejaran. Dalam upaya melarikan diri, kedua terduga pelaku diduga melawan arus dan menabrak pengemudi ojol di persimpangan lampu merah Gunung Sahari hingga terjatuh.",
+"Petugas bersama warga kemudian mengamankan keduanya di lokasi kejadian. Polisi juga menemukan benda menyerupai pistol, tetapi Akhmadi memastikan benda itu merupakan senjata api mainan, bukan senjata api sungguhan.",
+"HD dan ES kini diamankan di Polsek Sawah Besar untuk pemeriksaan lebih lanjut. Polisi masih mendalami peran masing-masing terduga pelaku dan rangkaian kejadian penjambretan tersebut."],
+sources=[("CariFakta - Viral Jambret di Jakpus, Dikejar Warga hingga Lawan Arus Lalu Tabrak Ojol","https://www.carifakta.com/2026/12/viral-jambret-di-jakpus-dikejar-warga.html"),("BeritaNow - Dikejar Polisi, Penjambret iPhone 18 Pro Max Tabrak Ojol","https://beritanow.com/dikejar-polisi-usai-jambret-iphone-18-pro-max-dua-pelaku-tabrak-ojol")]),
+dict(slug="kebakaran-gudang-kosambi-tangerang-9-desember-2026-malam",cat="Nasional",color="#b91c1c",
+title="Kebakaran Gudang di Kosambi Tangerang Malam Ini, Petugas Kerahkan 2 Unit Damkar",
+desc="Kebakaran melanda gudang di Kompleks Pergudangan Pantai Indah Dadap, Kosambi, Kabupaten Tangerang, Rabu malam 9 Desember 2026; laporan diterima pukul 18.21 WIB menurut Pusdalops Damkar.",
+paras=[
+"Kebakaran melanda sebuah gudang di Kompleks Pergudangan Pantai Indah Dadap, Blok HB Nomor 15, Kelurahan Dadap, Kecamatan Kosambi, Kabupaten Tangerang, Banten, pada Rabu (9/12/2026) malam. Informasi itu dilaporkan Liputan6.com berdasarkan keterangan Pusat Pengendalian Operasi (Pusdalops) Pemadam Kebakaran Kabupaten Tangerang.",
+"Menurut laporan Pusdalops, laporan kebakaran diterima pada pukul 18.21 WIB. Petugas tiba di lokasi pada pukul 18.32 WIB dan mulai melakukan operasi pemadaman satu menit kemudian, yakni pukul 18.33 WIB.",
+"Sebanyak dua unit kendaraan pemadam kebakaran jenis MP dan QR dengan total 10 personel dikerahkan untuk menangani kebakaran tersebut, demikian keterangan dalam laporan Pusdalops yang dikutip media.",
+"Hingga laporan awal diterbitkan, proses pemadaman masih berlangsung. Penyebab kebakaran maupun ada atau tidaknya korban dalam peristiwa tersebut belum diketahui.",
+"Warga di sekitar kawasan pergudangan diimbau menjauhi lokasi dan memberi ruang bagi petugas pemadam yang bekerja. Informasi resmi lanjutan mengenai penyebab, luas area terbakar, dan kerugian masih menunggu keterangan BPBD dan Damkar Kabupaten Tangerang."],
+sources=[("Liputan6 via Scrollink Media - Gudang di Kosambi Tangerang Terbakar","https://m.scrollinkmedia.com/id/news/detail/22807380")]),
 ]
 def e(s): return html.escape(str(s),quote=True)
 def layout(title,desc,body,path="",article=False):
@@ -252,8 +312,8 @@ def build():
     "svg{width:100%;height:auto;border-radius:12px}a{color:#b91c1c}footer{text-align:center;padding:24px;color:#475569}")
     open(os.path.join(ROOT,"assets/style.css"),"w").write(css)
     cards=""
-    for i,a in enumerate(A):
-        rel=[x for j,x in enumerate(A) if j!=i][:3]
+    for i,a in enumerate(reversed(A)):
+        rel=[x for x in reversed(A) if x is not a][:3]
         relhtml="".join(f'<li><a href="{x["slug"]}.html">{e(x["title"].upper())}</a></li>' for x in rel)
         src="".join(f'<li><a href="{e(u)}" rel="noopener noreferrer" target="_blank">{e(n)}</a></li>' for n,u in a["sources"])
         paras="".join(f"<p>{e(p)}</p>" for p in a["paras"])
@@ -268,7 +328,7 @@ def build():
     f'nasional, bola, ekonomi, cuaca, dan layanan publik. Setiap artikel ditulis ulang secara orisinal dan dilengkapi tautan sumber.</p>{cards}')
     open(os.path.join(ROOT,"index.html"),"w").write(layout(
         f"Berita Viral Hari Ini {DATE}: Nasional, Bola, Ekonomi, Cuaca",
-        "Berita viral Indonesia hari ini 9 Desember 2026: korban PHK disiapkan terima 100 persen upah 6 bulan, ibunda Kris Dayanti dimakamkan, helikopter jatuh di Jayawijaya, dan pabrik baterai Karawang.",home))
+        "Berita viral Indonesia hari ini 9 Desember 2026: kebakaran gudang Kosambi Tangerang malam ini, jambret viral Gunung Sahari tabrak ojol, dan MK tolak pembalut bebas PPN.",home))
     tentang=("<article><h1>TENTANG BERITA VIRAL HARI INI</h1><p>Berita Viral Hari Ini merangkum topik yang ramai dicari "
     "masyarakat Indonesia setiap hari, mulai dari berita nasional, sepak bola, ekonomi, cuaca, hingga layanan publik.</p>"
     "<p>Artikel ditulis ulang dengan bahasa sendiri, mengatribusikan klaim kepada sumbernya, dan menyertakan tautan sumber "
