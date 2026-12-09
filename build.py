@@ -6,6 +6,66 @@ BASE="https://yopapersib1933-bot.github.io/berita-viral-hari-ini"
 ROOT=os.path.dirname(os.path.abspath(__file__))
 DATE="9 Desember 2026"; ISO="2026-12-09"
 A=[
+dict(slug="korban-phk-jkp-100-persen-upah-6-bulan-2026",cat="Ekonomi",color="#047857",
+title="Korban PHK Berupah di Bawah Rp2,3 Juta Disiapkan Terima 100 Persen Upah 6 Bulan",
+desc="Pemerintah menyiapkan aturan JKP baru: pekerja berupah di bawah Rp2,3 juta yang terkena PHK menerima 100 persen upah selama 6 bulan, menurut Menko Perekonomian Airlangga Hartarto.",
+paras=[
+"Pemerintah tengah menyiapkan perubahan manfaat Jaminan Kehilangan Pekerjaan atau JKP bagi pekerja yang terkena pemutusan hubungan kerja. Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyampaikan pekerja dengan upah di bawah Rp2,3 juta akan mendapatkan manfaat sebesar 100 persen dari upahnya selama enam bulan, menurut laporan media pada Rabu (9/12/2026).",
+"Airlangga menjelaskan skema tersebut disesuaikan dengan kelompok upah. Pekerja dengan upah antara Rp3,83 juta hingga Rp5 juta disebut akan memperoleh manfaat JKP sebesar 60 persen dari upah selama enam bulan.",
+"Ketentuan perubahan manfaat JKP itu akan dituangkan dalam Peraturan Pemerintah yang saat ini masih dalam tahap persiapan, kata Airlangga. Karena itu, pekerja perlu menunggu aturan resmi terbit untuk mengetahui syarat, tata cara klaim, dan waktu berlakunya secara pasti.",
+"Kebijakan ini dilaporkan sebagai bagian dari rangkaian stimulus dan perlindungan pekerja yang disiapkan pemerintah untuk 2027, bersama program magang nasional, program vokasi, serta diskon iuran Jaminan Kecelakaan Kerja dan Jaminan Kematian bagi pekerja bukan penerima upah, menurut laporan Fortune Indonesia.",
+"Dalam pemberitaan yang sama, pemerintah juga menyebut Bantuan Subsidi Upah 2026 telah disiapkan dan diharapkan mulai disalurkan setelah 14 Desember 2026. Pembaca yang menunggu BSU maupun JKP disarankan memeriksa pengumuman resmi kementerian terkait dan BPJS Ketenagakerjaan, bukan tautan pendaftaran tidak resmi."],
+sources=[("NTV News - Pemerintah Siapkan Aturan Korban PHK Terima 100 Persen Upah Selama 6 Bulan","https://www.ntvnews.id/ekonomi/01130050/pemerintah-siapkan-aturan-korban-phk-terima-100-persen-upah-selama-6-bulan-ini-syaratnya"),("Fortune Indonesia - Pemerintah Siapkan Stimulus Ekonomi 2027, dari JKP hingga PPN DTP","https://www.fortuneidn.com/news/pemerintah-menyiapkan-sejumlah-stimulus-untuk-menjaga-pertumbuhan-ekonomi-nasional-pada-2027-00-6cmtl-42h0r2")]),
+dict(slug="ibunda-kris-dayanti-yuni-shara-dimakamkan-jeruk-purut",cat="Hiburan",color="#be185d",
+title="Ibunda Kris Dayanti dan Yuni Shara Dimakamkan di TPU Jeruk Purut Hari Ini",
+desc="Rochma Widadiningsih, ibunda Kris Dayanti dan Yuni Shara, dimakamkan di TPU Jeruk Purut Jakarta Selatan Rabu 9 Desember 2026 setelah wafat Selasa sore pada usia 76 tahun.",
+paras=[
+"Suasana duka menyelimuti pemakaman Rochma Widadiningsih, ibunda penyanyi Kris Dayanti dan Yuni Shara, di Tempat Pemakaman Umum Jeruk Purut, Jakarta Selatan, Rabu (9/12/2026) pagi. Keluarga dan pelayat mengantar almarhumah ke tempat peristirahatan terakhir, menurut laporan media hiburan.",
+"Rochma Widadiningsih yang akrab disapa Mama Yaya meninggal dunia pada Selasa (8/12/2026) sekitar pukul 16.11 WIB di Rumah Sakit Mayapada Lebak Bulus, Jakarta Selatan, pada usia 76 tahun, menurut pengumuman keluarga yang dikutip sejumlah media.",
+"Jenazah dilaporkan tiba di TPU Jeruk Purut sekitar pukul 09.40 WIB setelah disalatkan di dekat rumah duka di kawasan Pondok Labu. Kris Dayanti dan Yuni Shara tampak mengawal prosesi bersama keluarga besar.",
+"Atta Halilintar dilaporkan ikut turun ke liang lahat untuk mengazankan jenazah. Raul Lemos juga dilaporkan datang ke area pemakaman dan memanjatkan doa di pusara almarhumah setelah prosesi utama selesai.",
+"Sejumlah laporan menyebut almarhumah memiliki riwayat stroke dan sempat menjalani perawatan karena masalah kesehatan. Keluarga memasuki masa berkabung secara privat setelah rangkaian pemakaman selesai pada Rabu siang."],
+sources=[("iNews - Profil Rochma Widadiningsih, Ibunda KD dan Yuni Shara Meninggal Dunia di Usia 76 Tahun","https://beta.inews.co.id/amp/lifestyle/seleb/profil-rochma-widadiningsih-ibunda-kd-dan-yuni-shara-meninggal-dunia-di-usia-76-tahun"),("Haibunda - Ibunda Krisdayanti Meninggal, Aurel Ungkap Kondisi Terakhir Sang Nenek","https://www.haibunda.com/moms-life/20261209100022-76-401509/ibunda-krisdayanti-meninggal-aurel-ungkap-kondisi-terakhir-sang-nenek")]),
+dict(slug="helikopter-jatuh-jayawijaya-pilot-tewas-1-kru-dicari",cat="Nasional",color="#991b1b",
+title="Helikopter Jatuh di Jayawijaya: 3 Penumpang Selamat, Pilot Tewas, 1 Kru Dicari",
+desc="Helikopter Bell 206L PK-IWD jatuh di Jayawijaya Papua Pegunungan; tiga penumpang selamat dievakuasi ke Wamena, pilot meninggal, satu kru masih dicari tim SAR gabungan.",
+paras=[
+"Tim SAR gabungan mengevakuasi tiga penumpang selamat dari kecelakaan helikopter Bell 206L bernomor registrasi PK-IWD di Kabupaten Jayawijaya, Papua Pegunungan, menyusul pembaruan operasi pada Rabu (9/12/2026) pagi, menurut laporan TRT Indonesia.",
+"Helikopter yang dioperasikan PT Intan Angkasa Air Service itu jatuh di Desa Onggobaga, Distrik Bipri, pada Selasa (8/12/2026) sekitar pukul 10.00 WIT. Pesawat membawa lima orang: dua kru dan tiga penumpang karyawan PT Palapa Timur Telematika, berdasarkan kronologi Basarnas yang dikutip media.",
+"Pilot Kapten Edwin dilaporkan meninggal dunia dan ditemukan tertimpa badan helikopter. Jenazahnya belum dapat dievakuasi karena terjepit badan pesawat di lokasi dekat tebing, sementara satu kru bernama Andre masih dalam pencarian hingga Rabu.",
+"Korban selamat terakhir dilaporkan dievakuasi pada Rabu pagi pukul 06.40 WIT ke Wamena, menyusul dua penumpang lain yang lebih dulu dievakuasi pada Selasa sore. Operasi pencarian dan evakuasi dilanjutkan dengan memperhatikan cuaca dan keselamatan personel.",
+"Indikasi awal yang disampaikan Kantor SAR Jayapura menyebut baling-baling helikopter diduga mengenai pepohonan saat penerbangan kembali menuju Wamena. Penyebab resmi belum ditetapkan dan masih menunggu penyelidikan otoritas terkait, termasuk Komite Nasional Keselamatan Transportasi."],
+sources=[("TRT Indonesia - Tim SAR Evakuasi Tiga Korban Selamat Helikopter Bell 206L di Jayawijaya","https://www.trtindonesia.com/article/fc5a3edc44b7"),("Koran Papua - Hari Kedua Pencarian Helikopter Jatuh di Jayawijaya, Satu Korban Masih Hilang","https://koranpapua.id/2026/12/09/hari-kedua-pencarian-helikopter-jatuh-di-jayawijaya-satu-korban-masih-hilang/")]),
+dict(slug="prabowo-resmikan-pabrik-baterai-karawang-9-desember-2026",cat="Ekonomi",color="#166534",
+title="Prabowo Resmikan Pabrik Baterai Kendaraan Listrik di Karawang Hari Ini",
+desc="Presiden Prabowo meresmikan pabrik baterai kendaraan listrik CATIB di Karawang Rabu 9 Desember 2026, kapasitas awal 6,9 GWh dan menyerap sekitar 3.000 pekerja.",
+paras=[
+"Presiden Prabowo Subianto meresmikan pabrik baterai kendaraan listrik di Karawang, Jawa Barat, pada Rabu (9/12/2026) siang. Dalam acara yang sama, Prabowo juga melakukan peletakan batu pertama pembangunan smelter berbasis teknologi High Pressure Acid Leaching atau HPAL konsorsium Antam, IBC, dan CATL Group, menurut siaran Sekretariat Presiden yang dikutip sejumlah media.",
+"Pabrik tersebut dioperasikan PT Contemporary Amperex Technology Indonesia Battery atau CATIB, perusahaan patungan konsorsium asal China yang terdiri dari CATL, Brunp, dan Lygend dengan PT Aneka Tambang Tbk melalui Indonesia Battery Corporation. Fasilitas ini disebut sebagai ekosistem baterai kendaraan listrik terintegrasi ketiga di Indonesia.",
+"Kapasitas produksi tahap awal pabrik dilaporkan sebesar 6,9 gigawatt-jam atau GWh per tahun, dengan rencana pengembangan hingga sekitar 15 GWh. Menteri Koordinator Bidang Hilirisasi dan Energi Bahlil Lahadalia menyampaikan target pembangunan tambahan sekitar 9 sampai 10 GWh pada 2027, menurut laporan Investor Daily.",
+"Soal nilai investasi, laporan media berbeda. NTV News dan Investor Daily menyebut investasi awal 670 juta dolar AS atau sekitar Rp12,3 triliun, sedangkan laporan lain menyebut sekitar Rp7 triliun untuk pabrik berkapasitas 6,9 GWh. Pembaca perlu membedakan angka investasi proyek terintegrasi dengan nilai fasilitas pabriknya.",
+"Pabrik CATIB dilaporkan menyerap sekitar 3.000 tenaga kerja dan memproduksi sel baterai untuk kendaraan listrik serta sistem penyimpanan energi. Smelter HPAL di Halmahera, Maluku Utara, dirancang menghasilkan mixed hydroxide precipitate dengan kapasitas setara 55.000 ton per tahun dan ditargetkan mulai berproduksi pada 2028, menurut laporan media."],
+sources=[("NTV News - Prabowo Resmikan Pabrik Baterai EV Ketiga di Karawang","https://www.ntvnews.id/ekonomi/01129996/tok-prabowo-resmikan-pabrik-baterai-ev-ketiga-di-karawang-investasi-rp1233-triliun"),("Investor Daily - Pabrik Baterai EV Ketiga di Indonesia Diresmikan","https://investor.id/business/465095/pabrik-baterai-ev-ketiga-di-indonesia-diresmikan-investasi-rp-123-triliun")]),
+dict(slug="bantuan-pangan-beras-sphp-dipercepat-desember-2026",cat="Ekonomi",color="#047857",
+title="Bantuan Pangan dan Beras SPHP Dipercepat, Stok Diklaim Aman 6-7 Bulan",
+desc="Prabowo meminta penyaluran bantuan pangan dan beras SPHP dipercepat jelang Natal 2026; Menko Pangan menyebut stok beras, ayam, telur, jagung, dan ikan aman 6-7 bulan.",
+paras=[
+"Presiden Prabowo Subianto meminta penyaluran bantuan pangan dan beras program Stabilisasi Pasokan dan Harga Pangan atau SPHP dipercepat. Arahan itu disampaikan dalam rapat terbatas kesiapan pangan di Istana Merdeka, Jakarta, dan diungkapkan Menteri Koordinator Bidang Pangan Zulkifli Hasan kepada wartawan pada Selasa (8/12/2026), menurut laporan media pada Rabu (9/12/2026).",
+"Zulkifli menyatakan stok beras, ayam, telur, jagung, dan ikan saat ini cukup untuk memenuhi kebutuhan sekitar enam sampai tujuh bulan ke depan. Ia menyebut persediaan dari Natal dan Tahun Baru sampai Lebaran diharapkan aman.",
+"Meski stok diklaim aman, pemerintah mengantisipasi penurunan produksi padi pada Desember 2026 dan Januari 2027 karena musim tanam berlangsung di musim hujan. Panen diperkirakan baru dimulai pada Februari 2027, sehingga percepatan distribusi dinilai penting agar harga tidak keburu naik.",
+"Pemerintah juga dilaporkan telah menetapkan bantuan pangan senilai Rp1 juta bagi 33,2 juta kepala keluarga, dan penyalurannya belum menjangkau separuh penerima sehingga perlu dikebut. Laporan lain menyebut bantuan beras 10 kilogram disalurkan kepada 33,24 juta keluarga penerima manfaat.",
+"Masyarakat diimbau memantau pengumuman resmi pemerintah daerah dan Bulog mengenai jadwal penyaluran di wilayahnya, serta waspada terhadap pihak yang meminta biaya atau data pribadi dengan mengatasnamakan bantuan pangan."],
+sources=[("Kawula.id - Prabowo Minta Bantuan Pangan dan Beras SPHP Dipercepat","https://kawula.id/prabowo-minta-bantuan-pangan-dan-beras-sphp-dipercepat-jelang-natal-2026"),("Libas Jatim - Stok Ayam Telur dan Beras Aman, Prabowo Minta Bantuan Pangan Dipercepat","https://libasjatim.com/stok-ayam-telur-dan-beras-aman-prabowo-minta-bantuan-pangan-dipercepat/")]),
+dict(slug="banjir-rob-jakarta-utara-9-11-desember-2026-bpbd",cat="Cuaca",color="#0369a1",
+title="Waspada Banjir Rob Jakarta Utara 9-11 Desember 2026, Ini Imbauan BPBD",
+desc="BPBD DKI Jakarta memperingatkan potensi banjir rob di pesisir Jakarta Utara pada 9-11 Desember 2026 akibat pasang maksimum, puncak diperkirakan pagi hingga siang.",
+paras=[
+"Warga pesisir Jakarta Utara diminta meningkatkan kewaspadaan terhadap potensi banjir rob pada 9 sampai 11 Desember 2026. Badan Penanggulangan Bencana Daerah atau BPBD DKI Jakarta mengeluarkan peringatan menyusul fenomena pasang maksimum air laut, menurut keterangan BPBD yang dilaporkan media pada Rabu (9/12/2026).",
+"Informasi peringatan disampaikan berdasarkan pemberitahuan Badan Meteorologi, Klimatologi, dan Geofisika atau BMKG. BMKG Stasiun Meteorologi Kelas I Maritim Tanjung Priok memperkirakan puncak pasang maksimum berlangsung pada pukul 06.00 sampai 13.00 WIB, menurut laporan yang mengutip BPBD Jakarta Utara.",
+"Dinas Sumber Daya Air DKI Jakarta sebelumnya menyebut sejumlah kawasan yang perlu waspada antara lain Tanjungan, Muara Angke, Muara Baru, Pasar Ikan, Ancol Marina dan Jakarta International Stadium, Tanjung Priok dan Kali Baru, serta Marunda. Sebanyak 194 unit pompa stasioner di 71 lokasi disiagakan untuk mendukung penanganan genangan di Jakarta Utara.",
+"BPBD mengingatkan masyarakat memperhatikan perubahan cuaca dan kondisi permukaan air laut selama periode peringatan. Warga yang menemukan potensi genangan atau banjir diminta melaporkannya melalui aplikasi JAKI, dan untuk situasi darurat menghubungi layanan Jakarta Siaga 112.",
+"Peringatan ini bersifat kewaspadaan dini dan hasil pemodelan pasang dapat berubah mengikuti dinamika kondisi pesisir. Pantau informasi resmi BPBD DKI Jakarta dan BMKG sebelum beraktivitas di kawasan pesisir."],
+sources=[("Lensa Hukum - BPBD Peringatkan Ancaman Banjir Rob di Jakarta Utara","https://lensahukum.co.id/bpbd-peringatkan-banjir-rob-jakarta-utara"),("Dinas SDA Jakarta - Hadapi Potensi Rob Desember, 194 Pompa Disiagakan","https://dsda.jakarta.go.id/detail-artikel/hadapi-potensi-rob-desember-194-pompa-disiagakan-di-pesisir-jakarta-utara/210")]),
 dict(slug="kombes-iman-kaus-acab-bantah-makar",cat="Nasional",color="#991b1b",
 title="Kombes Iman Bantah Kaus ACAB untuk Makar, Kuasa Hukum Sebut Bentuk Kecewa",
 desc="Kuasa hukum Kombes Iman Imanuddin membantah kaus ACAB dibuat untuk mobilisasi massa atau makar; kaus itu disebut ungkapan kecewa setelah mutasi.",
@@ -178,7 +238,7 @@ def build():
     f'nasional, bola, ekonomi, cuaca, dan layanan publik. Setiap artikel ditulis ulang secara orisinal dan dilengkapi tautan sumber.</p>{cards}')
     open(os.path.join(ROOT,"index.html"),"w").write(layout(
         f"Berita Viral Hari Ini {DATE}: Nasional, Bola, Ekonomi, Cuaca",
-        "Berita viral Indonesia hari ini 9 Desember 2026: kaus ACAB Kombes Iman, KPI Pagi-Pagi Ambyar, SBY soal wapres, Cellebrite, jadwal Persib, dan BSU.",home))
+        "Berita viral Indonesia hari ini 9 Desember 2026: korban PHK disiapkan terima 100 persen upah 6 bulan, ibunda Kris Dayanti dimakamkan, helikopter jatuh di Jayawijaya, dan pabrik baterai Karawang.",home))
     tentang=("<article><h1>TENTANG BERITA VIRAL HARI INI</h1><p>Berita Viral Hari Ini merangkum topik yang ramai dicari "
     "masyarakat Indonesia setiap hari, mulai dari berita nasional, sepak bola, ekonomi, cuaca, hingga layanan publik.</p>"
     "<p>Artikel ditulis ulang dengan bahasa sendiri, mengatribusikan klaim kepada sumbernya, dan menyertakan tautan sumber "
