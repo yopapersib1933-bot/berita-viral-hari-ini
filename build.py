@@ -436,6 +436,36 @@ paras=[
 "Menurut Habiburokhman, loyalitas kepada Prabowo merupakan syarat penting bagi wakil presiden terpilih. Wapres mendatang diharapkan benar-benar menjadi mitra presiden dalam menjalankan pemerintahan hingga akhir masa jabatan, menurut Gerindra.",
 "Adapun sidang paripurna MPR untuk memilih wakil presiden pengganti Gibran Rakabuming Raka dijadwalkan berlangsung pada Jumat, 11 Desember 2026. Hingga Rabu, 9 Desember 2026, jabatan Wakil Presiden RI masih belum terisi, menurut laporan media."],
 sources=[("Holopis - Gerindra Ingatkan Amran dan Sugiono Jangan Berbalik Lawan Prabowo","https://holopis.com/2026/12/09/singgung-pengkhianatan-politik-gerindra-ingatkan-amran-dan-sugiono-jangan-berbalik-lawan-prabowo/"),("Lima Pagi - Gerindra Minta Dua Cawapres Tak Saingi Prabowo pada 2029","https://www.limapagi.id/gerindra-cawapres-prabowo-pilpres-2029")]),
+dict(slug="menkum-uu-perampasan-aset-kemenangan-rakyat-18-tahun",cat="Nasional",color="#991b1b",
+title="Menkum Sebut UU Perampasan Aset Kemenangan Rakyat Setelah 18 Tahun Diperjuangkan",
+desc="Menteri Hukum Supratman Andi Agtas menyebut pengesahan UU Perampasan Aset pada 19 November 2026 sebagai kemenangan seluruh rakyat setelah diperjuangkan 18 tahun.",
+paras=[
+"Menteri Hukum Supratman Andi Agtas menyebut pengesahan Undang-Undang Perampasan Aset sebagai kemenangan bagi seluruh rakyat Indonesia. Pernyataan itu disampaikan Supratman dalam siniar Kabinetalks yang dikutip media pada Rabu (9/12/2026).",
+"Menurut Supratman, regulasi tersebut merupakan hasil perjuangan panjang selama 18 tahun. Pemerintah bersama Dewan Perwakilan Rakyat akhirnya menyetujui dan mengesahkan UU Perampasan Aset dalam rapat paripurna pada 19 November 2026, menurut laporan NTV News.",
+"Supratman menilai keberhasilan pengesahan itu tidak terlepas dari keberanian politik Presiden Prabowo Subianto dalam mendorong lahirnya aturan yang selama ini dinantikan masyarakat. Ia menyebut pengesahan tersebut sebagai langkah berani seorang presiden, menurut kutipan pernyataannya.",
+"Supratman juga menjelaskan keberanian mengesahkan aturan perampasan aset diperlukan karena regulasi itu berpotensi menyentuh kepentingan pihak-pihak yang selama ini dapat menyembunyikan hasil kejahatan, menurut laporan media.",
+"Sebelumnya, Supratman menegaskan UU ini memberi perlindungan hukum bagi korban tindak pidana, termasuk nasabah asuransi dan korban investasi. Aset sitaan yang terbukti milik korban tidak langsung dirampas untuk kas negara, melainkan dapat dikembalikan kepada korban melalui mekanisme keberatan, kata Supratman."],
+sources=[("NTV News - Menkum: UU Perampasan Aset Jadi Kemenangan Rakyat","https://www.ntvnews.id/news/01129981/menkum-uu-perampasan-aset-jadi-kemenangan-rakyat-perjuangan-18-tahun-akhirnya-terwujud"),("CariFakta - Menkum Sebut Pengesahan UU Perampasan Aset sebagai Kemenangan Rakyat","https://www.carifakta.com/2026/12/menkum-sebut-pengesahan-uu-perampasan.html")]),
+dict(slug="kai-pesan-8-krl-baru-china-tiba-juli-2027",cat="Layanan",color="#0369a1",
+title="KAI Pesan 8 Rangkaian KRL Baru dari China, Mulai Tiba Juli 2027",
+desc="PT KAI mempercepat pengadaan delapan rangkaian KRL baru dari CRRC Qingdao Sifang untuk Commuter Line Jabodetabek, dijadwalkan tiba bertahap Juli sampai September 2027.",
+paras=[
+"PT Kereta Api Indonesia atau KAI mempercepat pengadaan delapan rangkaian Kereta Rel Listrik atau KRL baru dari China untuk mengatasi kepadatan penumpang Commuter Line Jabodetabek. Seluruh rangkaian dijadwalkan tiba di Indonesia secara bertahap mulai Juli hingga September 2027, menurut laporan media.",
+"Pengadaan dilakukan melalui kerja sama lanjutan dengan produsen kereta api asal China, CRRC Qingdao Sifang Co., Ltd., yang sebelumnya telah memasok 11 rangkaian KRL untuk Indonesia. Kesepakatan percepatan produksi dan pengiriman dicapai dalam pertemuan Direktur Utama KAI Bobby Rasyidin dengan jajaran manajemen CRRC Sifang di Qingdao, China, Selasa (8/12/2026).",
+"Berdasarkan jadwal yang disepakati, dua rangkaian akan diterima pada Juli 2027, empat rangkaian pada Agustus 2027, dan dua rangkaian terakhir pada September 2027. Jadwal tersebut merupakan target kedatangan armada, sedangkan tanggal mulai beroperasi melayani penumpang belum diumumkan KAI, menurut laporan media.",
+"KAI menggunakan skema pemesanan ulang atau repeat order sehingga produsen dapat melanjutkan produksi mengacu pada desain dan spesifikasi teknis pengadaan sebelumnya, tanpa mengulang pengembangan desain dari awal. Bobby Rasyidin menyampaikan skema itu dipilih untuk mempercepat pemenuhan armada dengan tetap menjaga kualitas dan standar keselamatan.",
+"Delapan rangkaian tambahan ini merupakan bagian dari program pemenuhan 35 rangkaian KRL untuk memperbarui armada Commuter Line Jabodetabek, bersama 11 rangkaian dari kerja sama sebelumnya dengan CRRC dan 16 rangkaian produksi PT Industri Kereta Api atau INKA. Peremajaan dinilai penting karena rata-rata usia sarana Commuter Line Jabodetabek sekitar 41 tahun, menurut KAI."],
+sources=[("Bewara - Delapan KRL Baru dari China Bakal Tiba pada 2027","https://bewara.co.id/delapan-krl-baru-dari-china-bakal-tiba-pada-2027-ini-rincian-jadwalnya"),("Pasundan Ekspres - KAI Pesan 8 Rangkaian KRL Baru dari China","http://pasundanekspres.id/nasional/kai-pesan-8-rangkaian-krl-baru-dari-china-mulai-tiba-juli-2027")]),
+dict(slug="peringatan-cuaca-ekstrem-banten-10-17-desember-2026-bmkg",cat="Cuaca",color="#0369a1",
+title="Peringatan Cuaca Ekstrem Sepekan di Banten, Waspada Banjir hingga Longsor",
+desc="BMKG Wilayah II memperingatkan potensi hujan lebat di Banten pada 10-17 Desember 2026 yang dapat memicu genangan, banjir, longsor, banjir bandang, dan pohon tumbang.",
+paras=[
+"Badan Meteorologi, Klimatologi, dan Geofisika atau BMKG Wilayah II memberikan peringatan dini cuaca ekstrem untuk wilayah Banten. Dalam sepekan pada 10 sampai 17 Desember 2026, beberapa kabupaten dan kota berpotensi mengalami hujan lebat, menurut BMKG.",
+"BMKG menyebut Madden-Julian Oscillation atau MJO terpantau aktif di fase 2 dan secara spasial diprediksi memasuki wilayah Provinsi Banten sehingga dapat meningkatkan potensi pertumbuhan awan hujan, menurut keterangan BMKG Wilayah II.",
+"BMKG mengimbau masyarakat tetap tenang dan waspada, khususnya di wilayah rawan bencana hidrometeorologi yang dapat memicu genangan, banjir, longsor, banjir bandang, dan pohon tumbang. Imbauan itu disampaikan BMKG Wilayah II melalui akun Instagramnya pada Rabu (9/12/2026).",
+"Wilayah yang berpotensi hujan lebat pada periode tersebut antara lain Kabupaten Lebak, Kabupaten Pandeglang, serta Kabupaten Tangerang bagian tengah dan selatan. Sementara itu, Kota Tangerang Selatan, Kota Serang, Kota Cilegon, Kabupaten Serang, dan Kota Tangerang berpotensi hujan sedang, menurut rincian BMKG yang dikutip media.",
+"BMKG meminta masyarakat melakukan langkah antisipatif, seperti memastikan saluran air tidak tersumbat, menghindari perjalanan ke daerah rawan banjir, dan mengamankan barang-barang penting. Masyarakat juga diminta memantau informasi cuaca melalui kanal resmi BMKG agar aktivitas harian tetap aman."],
+sources=[("TV Bangsa - Peringatan Cuaca Ekstrem Sepekan di Banten","https://www.tvbangsa.id/berita/peringatan-cuaca-ekstrem-sepekan-di-banten-waspada-banjir-hingga-longsor-47c0e18f"),("Lima Pagi - BMKG Peringatkan Hujan Lebat di Banten hingga 17 Desember","https://www.limapagi.id/bmkg-peringatkan-cuaca-ekstrem-banten")]),
 ]
 def e(s): return html.escape(str(s),quote=True)
 def layout(title,desc,body,path="",article=False):
@@ -489,7 +519,7 @@ def build():
     f'nasional, bola, ekonomi, cuaca, dan layanan publik. Setiap artikel ditulis ulang secara orisinal dan dilengkapi tautan sumber.</p>{cards}')
     open(os.path.join(ROOT,"index.html"),"w").write(layout(
         f"Berita Viral Hari Ini {DATE}: Nasional, Bola, Ekonomi, Cuaca",
-        "Berita viral Indonesia hari ini 10 Desember 2026: gempa M 5,3 guncang Pacitan, Huawei MatePad Pro 12 inci resmi di Indonesia, dan Gerindra ingatkan Amran-Sugiono jangan saingi Prabowo.",home))
+        "Berita viral Indonesia hari ini 10 Desember 2026: Menkum sebut UU Perampasan Aset kemenangan rakyat, KAI pesan 8 KRL baru dari China, dan peringatan cuaca ekstrem Banten.",home))
     tentang=("<article><h1>TENTANG BERITA VIRAL HARI INI</h1><p>Berita Viral Hari Ini merangkum topik yang ramai dicari "
     "masyarakat Indonesia setiap hari, mulai dari berita nasional, sepak bola, ekonomi, cuaca, hingga layanan publik.</p>"
     "<p>Artikel ditulis ulang dengan bahasa sendiri, mengatribusikan klaim kepada sumbernya, dan menyertakan tautan sumber "
