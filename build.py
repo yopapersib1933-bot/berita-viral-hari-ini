@@ -4,7 +4,7 @@ All factual claims attributed; source links included per article."""
 import html, json, os, shutil
 BASE="https://yopapersib1933-bot.github.io/berita-viral-hari-ini"
 ROOT=os.path.dirname(os.path.abspath(__file__))
-DATE="9 Desember 2026"; ISO="2026-12-09"
+DATE="10 Desember 2026"; ISO="2026-12-10"
 A=[
 dict(slug="korban-phk-jkp-100-persen-upah-6-bulan-2026",cat="Ekonomi",color="#047857",
 title="Korban PHK Berupah di Bawah Rp2,3 Juta Disiapkan Terima 100 Persen Upah 6 Bulan",
@@ -337,6 +337,73 @@ paras=[
 "Dua nama calon wakil presiden yang akan dipilih adalah Andi Amran Sulaiman dan Sugiono. Pimpinan MPR berharap rencana pertemuan Presiden Prabowo dengan para ketua umum partai politik sebelum paripurna dapat memberi titik terang mengenai arah pemilihan, menurut laporan Investor Daily.",
 "Eddy memastikan ketua umum partai politik masuk daftar undangan sidang paripurna tersebut, selain Presiden, jajaran kabinet, dan pimpinan lembaga tinggi negara. Hasil resmi siapa wakil presiden terpilih tetap menunggu jalannya Sidang Paripurna MPR pada Jumat mendatang."],
 sources=[("Scrollink Media - Selain Presiden, MPR Bakal Undang Ketum Parpol hingga Menteri di Sidang Paripurna Cawapres","https://m.scrollinkmedia.com/id/news/detail/22807306"),("Investor Daily - Pertemuan Prabowo dan Ketum Parpol akan Jadi Rujukan MPR saat Pemilihan Wapres","https://investor.id/national/465159/pertemuan-prabowo-dan-ketum-parpol-akan-jadi-rujukan-mpr-saat-pemilihan-wapres")]),
+
+dict(slug="mpr-siapkan-1464-surat-suara-wapres-bambang-pacul-ketua-panitia",cat="Politik",color="#7c3aed",
+title="MPR Siapkan 1.464 Surat Suara Wapres, Bambang Pacul Jadi Ketua Panitia Voting",
+desc="MPR membentuk Panitia Pemungutan Suara wapres dipimpin Bambang Pacul dan menyiapkan 1.464 surat suara untuk antisipasi dua putaran pada paripurna Jumat 11 Desember 2026.",
+paras=[
+"Majelis Permusyawaratan Rakyat atau MPR mematangkan persiapan Sidang Paripurna pemilihan Wakil Presiden pada Jumat (11/12/2026). MPR membentuk Panitia Pemungutan Suara yang dipimpin Wakil Ketua MPR Bambang Wuryanto alias Bambang Pacul, menurut laporan media pada Rabu (9/12/2026).",
+"Panitia tersebut beranggotakan sembilan orang yang mewakili delapan fraksi partai politik dan satu kelompok DPD. Mereka bertanggung jawab atas proses pemungutan hingga penghitungan suara apabila pemilihan tidak selesai melalui musyawarah mufakat, kata Bambang Pacul di Kompleks Parlemen, Senayan, Jakarta.",
+"Untuk mengantisipasi pemungutan suara dua putaran, MPR menyiapkan 732 surat suara pada setiap putaran atau total sedikitnya 1.464 surat suara. Seluruhnya ditandatangani Ketua MPR Ahmad Muzani, sesuai kesepakatan rapat pimpinan, menurut penjelasan Bambang.",
+"Surat suara putaran kedua disiapkan apabila dua calon wapres memperoleh jumlah suara yang sama pada pemungutan pertama. Dua nama yang tercantum adalah Andi Amran Sulaiman dengan nomor urut 01 dan Sugiono dengan nomor urut 02, menurut laporan media.",
+"Secara teknis, MPR menyediakan 10 bilik pemungutan suara dan satu kotak suara transparan. Anggota MPR boleh menandai pilihan dengan centang, silang, atau lingkaran, sedangkan tanda dengan cara mencoblos dinyatakan tidak sah, kata Bambang.",
+"Seluruh rangkaian pemungutan dan penghitungan suara diperkirakan memakan waktu maksimal 3,5 jam, termasuk apabila berlangsung dua putaran. Panitia khusus tersebut akan dibubarkan setelah wapres terpilih ditetapkan, menurut keterangan Bambang Pacul."],
+sources=[("TV Bangsa - Antisipasi Dua Putaran, MPR Siapkan 1.464 Surat Suara Wapres","https://www.tvbangsa.id/berita/antisipasi-dua-putaran-mpr-siapkan-1464-surat-suara-wapres-cb9780f7"),("Astakom - MPR Siapkan 10 Bilik Suara, Begini Alur Voting Pemilihan Wapres","https://astakom.com/2026/12/09/mpr-siapkan-10-bilik-suara-begini-alur-voting-pemilihan-wapres")]),
+dict(slug="wabup-cianjur-ramzi-host-tv-digugat-tujuh-warga-ke-mk",cat="Nasional",color="#b91c1c",
+title="Wabup Cianjur Ramzi Masih Jadi Host TV, Tujuh Warga Gugat UU Pemda ke MK",
+desc="Tujuh warga Cianjur menggugat UU Pemerintahan Daerah ke MK karena Wakil Bupati Ramzi Geys Thebe masih aktif menjadi host TV; perkara terdaftar nomor 456/PUU-XXIV/2026.",
+paras=[
+"Aktivitas Wakil Bupati Cianjur Ramzi Geys Thebe yang masih bekerja sebagai pembawa acara televisi menjadi sorotan tujuh warga Kabupaten Cianjur. Mereka membawa persoalan itu ke Mahkamah Konstitusi atau MK melalui gugatan terhadap Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah, menurut laporan NTV News pada Rabu (9/12/2026).",
+"Berdasarkan penelusuran pada situs resmi MK, permohonan tersebut terdaftar dengan nomor perkara 456/PUU-XXIV/2026. Tujuh pemohonnya adalah Dede Rian, Isma Maulana Ihsan, Asep Soleh Somadin, Abdul Muhaemin, Rizal Fadilah, Zidan Fathur Rahman, dan Mulki Putra Munggarah.",
+"Para pemohon menguji Pasal 76 ayat (1) huruf c UU Pemerintahan Daerah. Mereka menilai aturan itu belum memberikan batasan tegas mengenai pekerjaan profesional atau komersial yang masih dapat dijalankan kepala daerah dan wakil kepala daerah selama menduduki jabatan, menurut laporan media.",
+"Dalam permohonannya, para pemohon menyinggung Ramzi yang disebut masih aktif menjalankan kegiatan profesional dan/atau komersial pribadi sebagai pembawa acara televisi. Mereka berpendapat jabatan kepala daerah menuntut tanggung jawab penuh tanpa pembagian waktu kerja atau sif.",
+"Sidang pemeriksaan pendahuluan perkara tersebut telah digelar di Gedung MK, Jakarta, pada Selasa (8/12/2026). Majelis hakim meminta para pemohon memperjelas alasan hukum dan kerugian konstitusional yang mereka alami, menurut laporan yang mengutip jalannya sidang.",
+"Para pemohon diberi waktu 14 hari untuk memperbaiki permohonan, dengan batas penyerahan pada Senin (21/12/2026) pukul 12.00 WIB. Hingga kini belum ada putusan MK yang menyatakan aktivitas Ramzi sebagai host TV melanggar UU Pemerintahan Daerah, sehingga perkara ini masih berupa argumentasi hukum para pemohon."],
+sources=[("NTV News - Warga Cianjur Gugat UU Pemda ke MK soal Wakil Bupati yang Masih Jadi Host TV","https://www.ntvnews.id/news/01129984/warga-cianjur-gugat-uu-pemda-ke-mk-soal-wakil-bupati-yang-masih-jadi-host-tv"),("HukumID - Ramzi Masih Jadi Host, Warga Cianjur Gugat UU Pemda ke MK","https://hukumid.co.id/ramzi-masih-jadi-host-warga-cianjur-gugat-uu-pemda-ke-mk/")]),
+dict(slug="18-jembatan-aceh-tengah-putus-5034-warga-12-desa-terisolir",cat="Nasional",color="#0369a1",
+title="18 Jembatan Putus Diterjang Banjir, 5.034 Warga di 12 Desa Aceh Tengah Terisolir",
+desc="Banjir dan longsor memutus 18 jembatan serta merusak 12 ruas jalan di Aceh Tengah; 5.034 warga atau 1.581 KK di 12 desa terisolir, kata BPBD setempat.",
+paras=[
+"Sebanyak 5.034 jiwa atau 1.581 kepala keluarga di 12 desa pada enam kecamatan di Kabupaten Aceh Tengah, Aceh, terisolir akibat banjir dan tanah longsor. Akses darat menuju wilayah tersebut lumpuh karena 12 ruas jalan rusak dan 18 jembatan terputus, menurut keterangan Kepala BPBD Aceh Tengah Andalika pada Rabu (9/12/2026).",
+"Andalika menyebut jalur darat menuju belasan desa itu tidak bisa dilintasi kendaraan roda dua maupun roda empat. Desa yang terisolir antara lain Jamur Konyel, Atu Payung, dan Serule di Kecamatan Bintang, serta Desa Gewat di Kecamatan Linge, menurut laporan media.",
+"Putusnya akses transportasi disebabkan jembatan yang hanyut diterjang banjir, jalan amblas, hingga badan jalan tertimbun material longsor. Secara keseluruhan, banjir di Kabupaten Aceh Tengah menerjang 14 desa di enam kecamatan, kata Andalika.",
+"Bupati Aceh Tengah Haili Yoga menetapkan status tanggap darurat bencana banjir bandang, banjir, dan tanah longsor selama 14 hari. Kebijakan itu tertuang dalam Keputusan Bupati Aceh Tengah Nomor 360/766/BPBD/2026 yang berlaku sejak Selasa (8/12/2026) hingga 21 Desember 2026.",
+"Haili Yoga juga menemui Kepala BNPB Letjen TNI Kristomei Sianturi di Jakarta pada Rabu (9/12/2026) untuk menyampaikan kondisi terkini bencana. Ia berharap pemerintah pusat membantu membuka kembali akses transportasi, memperbaiki jembatan darurat, dan menjangkau masyarakat yang masih terisolir, menurut keterangan Prokopim Aceh Tengah.",
+"Menanggapi laporan tersebut, Kepala BNPB menyampaikan rencana turun langsung ke wilayah Aceh Tengah pada Jumat (11/12/2026). Warga di daerah rawan banjir dan longsor diimbau tetap waspada mengikuti perkembangan cuaca dan arahan petugas di lapangan."],
+sources=[("AFU.id - 18 Jembatan Putus dan 12 Jalan Rusak, 5.034 Warga di 12 Desa Aceh Tengah Terisolir","https://afu.id/nusantara/18-jembatan-putus-dan-12-jalan-rusak-diterjang-banjirlongsor-5034-warga-di-12-desa-aceh-tengah-terisolir"),("Prokopim Aceh Tengah - Temui Kepala BNPB, Bupati Haili Yoga Sampaikan Kondisi Terkini Bencana Aceh Tengah","https://humas.acehtengahkab.go.id/temui-kepala-bnpb-bupati-haili-yoga-sampaikan-kondisi-terkini-bencana-aceh-tengah-jumat-dijadwalkan-tiba-dengan-hercules/")]),
+dict(slug="viral-kental-manis-sachet-menu-mbg-bgn-kecolongan",cat="Nasional",color="#b45309",
+title="Viral Kental Manis Sachet Masuk Menu MBG, BGN Dinilai Kecolongan",
+desc="Foto menu Makan Bergizi Gratis berisi kental manis sachet viral di media sosial; ahli gizi menilai BGN kecolongan karena produk itu tinggi gula dan bukan pengganti susu anak.",
+paras=[
+"Program Makan Bergizi Gratis atau MBG kembali menjadi sorotan setelah kental manis kemasan sachet ditemukan masuk ke menu yang dibagikan kepada anak-anak. Temuan itu viral di media sosial setelah seorang warganet membagikan foto menu MBG berisi kental manis, telur rebus, bulir jagung, parutan keju, dan susu UHT, menurut laporan CNBC Indonesia yang dikutip media pada Rabu (9/12/2026).",
+"Banyak warganet mengkritik kehadiran sachet kental manis tersebut. Produk itu dinilai tidak boleh dijadikan minuman susu untuk anak karena kandungan gulanya tinggi dan nutrisinya minim, menurut laporan yang sama.",
+"Ahli gizi masyarakat dr. Tan Shot Yen menilai Badan Gizi Nasional atau BGN telah kecolongan. Menurutnya, persoalan ini menunjukkan lemahnya pengawasan pelaksanaan MBG, padahal BGN memiliki perangkat pengawasan hingga tingkat wilayah dan kecamatan.",
+"dr. Tan menegaskan pemberian kental manis sebagai pengganti susu untuk anak merupakan praktik yang tidak tepat. Ia menyebut produk tersebut tidak dirancang untuk memenuhi kebutuhan nutrisi anak layaknya susu, dan mendorong kasus seperti ini segera dilaporkan kepada BGN untuk ditindaklanjuti.",
+"Sebagai konteks, menu MBG wajib memenuhi target energi harian serta membatasi gula, garam, dan lemak berdasarkan Peraturan BGN Nomor 5 Tahun 2026 dan Keputusan Kepala BGN Nomor 401.1 Tahun 2025, menurut laporan media. Kandungan gula pada kental manis disebut mencapai 40-50 persen mengutip laman Institut Pertanian Bogor.",
+"Sebelumnya BGN juga melarang penggunaan susu kental manis, minuman rasa susu, dan minuman mengandung susu dalam menu MBG, serta merekomendasikan susu pasteurisasi, UHT, atau susu steril full cream plain tanpa tambahan gula, menurut keterangan anggota Komisi IX DPR RI Netty Prasetiyani Aher. Orang tua yang menemukan menu serupa disarankan melaporkannya melalui kanal resmi BGN."],
+sources=[("Lapor.co.id - Viral Ada Kental Manis Sachet di Menu MBG, BGN Dinilai Kecolongan","https://lapor.co.id/berita/viral-ada-kental-manis-sachet-di-menu-mbg-bgn-dinilai-kecolongan"),("DPR RI - Larangan Minuman Rasa Susu dalam MBG","https://www.dpr.go.id/kegiatan-dpr/berita/Larangan-Minuman-Rasa-Susu-dalam-MBG-Legislator-Pastikan-di-Lapangan-Tak-Ada-Penyimpangan-68989")]),
+dict(slug="kpk-periksa-eks-kepala-bnpb-suharyanto-mabes-tni",cat="Hukum",color="#7c2d12",
+title="KPK Periksa Eks Kepala BNPB Suharyanto di Mabes TNI, Status Masih Saksi",
+desc="KPK memeriksa mantan Kepala BNPB Letjen TNI Suharyanto sebagai saksi kasus dugaan korupsi Dana Siap Pakai kebencanaan; penyidik mendalami peran Bima Setiawan dan Richard Erlangga.",
+paras=[
+"Komisi Pemberantasan Korupsi atau KPK memeriksa mantan Kepala Badan Nasional Penanggulangan Bencana, Letjen TNI Suharyanto, sebagai saksi dalam kasus dugaan korupsi pengadaan barang dan jasa Dana Siap Pakai atau DSP kebencanaan BNPB periode 2024-2026. Pemeriksaan berlangsung di Markas Besar TNI, Cilangkap, Jakarta Timur, pada Selasa (8/12/2026), menurut keterangan Juru Bicara KPK Budi Prasetyo.",
+"Ketua KPK Setyo Budiyanto menjelaskan lokasi pemeriksaan di lingkungan militer dipilih demi efisiensi dan efektivitas, hasil koordinasi dengan Pusat Polisi Militer TNI. Ia menegaskan Suharyanto diperiksa dalam kapasitas sebagai saksi, bukan tersangka, menurut pernyataannya di Jakarta pada Rabu (9/12/2026).",
+"Budi Prasetyo mengatakan penyidik mengonfirmasi posisi jabatan tersangka Bima Setiawan dan Richard Erlangga. KPK ingin mengetahui alasan keduanya bisa memiliki peran dan kewenangan strategis dalam proses pengadaan barang dan jasa di BNPB, termasuk apakah mereka memiliki jabatan resmi terkait penggunaan anggaran, kata Budi.",
+"Bima Setiawan adalah tenaga ahli sekaligus adik Suharyanto, sedangkan Richard Erlangga juga tenaga ahli Kepala BNPB, menurut laporan media. Pemeriksaan ini merupakan yang kedua bagi Suharyanto dalam perkara tersebut setelah pemeriksaan pertama pada Kamis (12/11/2026).",
+"Dalam perkara ini KPK telah menetapkan lima tersangka dalam dua klaster. Mereka diduga menerima suap senilai Rp4,8 miliar, emas seberat 325 gram, serta uang dalam mata uang dolar Singapura dan Amerika Serikat, menurut keterangan KPK yang dikutip media.",
+"Setyo menyatakan belum menerima informasi mengenai penetapan Suharyanto sebagai tersangka. Penyidikan saat ini masih berfokus pada berkas perkara lima orang yang telah ditetapkan sebagai tersangka, kata Ketua KPK tersebut."],
+sources=[("Bloomberg Technoz - KPK Ungkap Isi Pemeriksaan Eks Kepala BNPB Suharyanto","https://www.bloombergtechnoz.com/detail-news/130189/kpk-ungkap-isi-pemeriksaan-eks-kepala-bnpb-suharyanto"),("Media Kompeten - Ketua KPK Jelaskan Alasan Pemeriksaan Suharyanto di Mabes TNI","https://www.mediakompeten.co.id/kpk-jelaskan-pemeriksaan-suharyanto-mabes-tni")]),
+dict(slug="konser-bts-jakarta-pramono-dampak-ekonomi-rp900-miliar",cat="Hiburan",color="#6d28d9",
+title="Konser BTS 3 Hari di Jakarta, Pramono Prediksi Dampak Ekonomi Rp900 Miliar",
+desc="Gubernur DKI Jakarta Pramono Anung memproyeksikan konser BTS di GBK pada 26, 27, dan 29 Desember 2026 menghasilkan dampak ekonomi sekitar Rp900 miliar, dengan 15 ribu penonton asing per hari.",
+paras=[
+"Konser grup musik asal Korea Selatan BTS selama tiga hari di Jakarta diproyeksikan memberikan dampak ekonomi sekitar Rp900 miliar. Proyeksi itu disampaikan Gubernur DKI Jakarta Pramono Anung dalam peringatan Hari Antikorupsi Sedunia di Ancol, Jakarta Utara, pada Rabu (9/12/2026), menurut laporan media.",
+"Konser BTS dijadwalkan berlangsung pada 26, 27, dan 29 Desember 2026 di Stadion Utama Gelora Bung Karno atau SUGBK, Senayan, Jakarta Pusat. Pramono memperkirakan dampak ekonomi mencapai lebih dari Rp300 miliar per hari, sehingga total tiga hari kurang lebih Rp900 miliar, kata Pramono.",
+"Menurut Pramono, salah satu pendorongnya adalah kehadiran penonton dari luar negeri. Ia memperkirakan sekitar 15.000 penonton asing datang setiap hari untuk menyaksikan konser BTS di Jakarta.",
+"Dampak ekonomi tersebut disebut tidak hanya berasal dari penjualan tiket, tetapi juga meningkatnya aktivitas sektor pariwisata, perhotelan, transportasi, kuliner, hingga pusat perbelanjaan, menurut penjelasan Pramono yang dikutip media. Hotel, restoran, perusahaan transportasi, dan pedagang suvenir termasuk sektor yang berpotensi menerima manfaat langsung.",
+"Pramono juga mengungkapkan tingginya minat masyarakat terhadap konser tersebut. Tiket untuk tiga hari penyelenggaraan disebut telah habis terjual dalam waktu kurang dari satu jam setelah penjualan dibuka, menurut pernyataannya.",
+"Pemerintah Provinsi DKI Jakarta disebut menyiapkan dukungan agar penyelenggaraan konser berjalan lancar, termasuk menghiasi sejumlah ikon ibu kota dengan nuansa ungu untuk menyambut BTS dan para penggemarnya, menurut laporan media. Angka Rp900 miliar itu masih berupa proyeksi pemerintah daerah, bukan hasil akhir setelah konser berlangsung."],
+sources=[("Validnews - Konser BTS Jakarta Diprediksi Hasilkan Rp900 Miliar","https://validnews.id/kultura/2026/12/09/konser-bts-jakarta-diprediksi-hasilkan-rp900-miliar-124100424"),("Kabar Jakarta - Konser BTS Tiga Hari, Jakarta Bidik Perputaran Ekonomi Rp900 Miliar","https://www.kabarjakarta.com/ekonomi-bisnis/konser-bts-tiga-hari-jakarta-bidik-perputaran-ekonomi-rp900-miliar")]),
 ]
 def e(s): return html.escape(str(s),quote=True)
 def layout(title,desc,body,path="",article=False):
@@ -390,7 +457,7 @@ def build():
     f'nasional, bola, ekonomi, cuaca, dan layanan publik. Setiap artikel ditulis ulang secara orisinal dan dilengkapi tautan sumber.</p>{cards}')
     open(os.path.join(ROOT,"index.html"),"w").write(layout(
         f"Berita Viral Hari Ini {DATE}: Nasional, Bola, Ekonomi, Cuaca",
-        "Berita viral Indonesia hari ini 9 Desember 2026: menteri hingga ketum parpol diundang pelantikan wapres 11 Desember, Iwan Bule laporkan Dirut PHE, dan Borneo FC kalah 0-4 dari Kuching City.",home))
+        "Berita viral Indonesia hari ini 10 Desember 2026: kental manis sachet viral di menu MBG, KPK periksa eks Kepala BNPB Suharyanto, dan konser BTS Jakarta diproyeksi Rp900 miliar.",home))
     tentang=("<article><h1>TENTANG BERITA VIRAL HARI INI</h1><p>Berita Viral Hari Ini merangkum topik yang ramai dicari "
     "masyarakat Indonesia setiap hari, mulai dari berita nasional, sepak bola, ekonomi, cuaca, hingga layanan publik.</p>"
     "<p>Artikel ditulis ulang dengan bahasa sendiri, mengatribusikan klaim kepada sumbernya, dan menyertakan tautan sumber "
