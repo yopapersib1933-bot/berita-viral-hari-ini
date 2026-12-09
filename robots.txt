@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yopapersib1933-bot.github.io/berita-viral-hari-ini/sitemap.xml
