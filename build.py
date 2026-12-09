@@ -466,6 +466,36 @@ paras=[
 "Wilayah yang berpotensi hujan lebat pada periode tersebut antara lain Kabupaten Lebak, Kabupaten Pandeglang, serta Kabupaten Tangerang bagian tengah dan selatan. Sementara itu, Kota Tangerang Selatan, Kota Serang, Kota Cilegon, Kabupaten Serang, dan Kota Tangerang berpotensi hujan sedang, menurut rincian BMKG yang dikutip media.",
 "BMKG meminta masyarakat melakukan langkah antisipatif, seperti memastikan saluran air tidak tersumbat, menghindari perjalanan ke daerah rawan banjir, dan mengamankan barang-barang penting. Masyarakat juga diminta memantau informasi cuaca melalui kanal resmi BMKG agar aktivitas harian tetap aman."],
 sources=[("TV Bangsa - Peringatan Cuaca Ekstrem Sepekan di Banten","https://www.tvbangsa.id/berita/peringatan-cuaca-ekstrem-sepekan-di-banten-waspada-banjir-hingga-longsor-47c0e18f"),("Lima Pagi - BMKG Peringatkan Hujan Lebat di Banten hingga 17 Desember","https://www.limapagi.id/bmkg-peringatkan-cuaca-ekstrem-banten")]),
+dict(slug="21-gudang-surabaya-terbakar-12-jam-ledakan-margomulyo",cat="Nasional",color="#991b1b",
+title="21 Gudang di Surabaya Terbakar Lebih dari 12 Jam, Rentetan Ledakan Terdengar",
+desc="Kebakaran melahap 21 gudang di Sentral Margomulyo Permai, Surabaya, sejak Selasa malam 8 Desember 2026; api baru terkendali Rabu pagi dan tidak ada korban jiwa, menurut DPKP Surabaya.",
+paras=[
+"Sebanyak 21 gudang di kompleks pergudangan Sentral Margomulyo Permai, Surabaya, terbakar lebih dari 12 jam sejak Selasa (8/12/2026) malam. Dinas Pemadam Kebakaran dan Penyelamatan atau DPKP Kota Surabaya menerima laporan awal sekitar pukul 20.06 WIB melalui command center, menurut DPKP.",
+"Saat petugas tiba, api sudah membakar beberapa gudang dan cepat merambat ke bangunan lain di Blok A, dari Gudang A7 hingga A28. Kepala DPKP Kota Surabaya Laksita Rini menyebut perambatan berlangsung cepat karena atap antarbangunan saling menyambung tanpa sekat, menurut laporan media.",
+"Selama kebakaran, rentetan ledakan terdengar dari dalam area gudang. Saksi menyebut ledakan diduga berasal dari tabung LPG yang terbakar, sementara gudang-gudang itu menyimpan barang mudah terbakar seperti plastik, kertas, oli, bahan kimia, dan ethanol, menurut laporan media.",
+"DPKP mengerahkan 30 unit mobil pemadam, lima unit rescue, dan tujuh mobil tangki untuk pasokan air, dibantu robot pemadam kebakaran. Api berhasil dikendalikan sekitar pukul 06.00 WIB Rabu (9/12/2026), lalu pembasahan dilanjutkan hingga lokasi dinyatakan kondusif, menurut DPKP.",
+"Api diduga bermula dari Gudang A8 yang menyimpan plastik, tetapi penyebab pasti kebakaran masih diselidiki kepolisian. Meski kerugian material diperkirakan besar dan masih didata, tidak ada korban jiwa maupun korban luka dalam peristiwa ini, menurut DPKP Surabaya."],
+sources=[("BeritaTren - Kebakaran 21 Gudang di Surabaya","https://www.beritatren.com/nasional/kebakaran-21-gudang-di-surabaya-api-berkobar-semalaman-dan-robot-pemadam-diterjunkan/"),("RTM - Kebakaran Musnahkan 21 Gudang di Surabaya","https://berita.rtm.gov.my/global/senarai-berita-global/senarai-artikel/kebakaran-musnahkan-21-gudang-di-surabaya/")]),
+dict(slug="6-pesilat-mojokerto-ditangkap-korban-buta-permanen",cat="Hukum",color="#7c2d12",
+title="6 Pesilat di Mojokerto Ditangkap Usai Keroyok Warga, Satu Korban Buta Permanen",
+desc="Polres Mojokerto menangkap enam anggota kelompok perguruan silat terkait penganiayaan tiga warga saat konvoi; satu korban mengalami kebutaan permanen pada mata kanan, kata polisi.",
+paras=[
+"Polisi menangkap enam anggota kelompok perguruan silat yang terlibat penganiayaan terhadap tiga warga di Mojokerto, Jawa Timur. Aksi kekerasan saat konvoi pada Minggu (19/4/2026) dini hari itu menyebabkan satu korban mengalami kebutaan permanen pada mata kanan, menurut Polres Mojokerto.",
+"Kanit Resmob Satreskrim Polres Mojokerto Iptu Sukron Makmun menjelaskan, lima tersangka ditangkap pada Jumat (4/12/2026), sedangkan satu tersangka lain lebih dahulu diamankan pada 20 April 2026. Penangkapan lima orang itu merupakan hasil pengembangan pemeriksaan terhadap tersangka pertama, kata Sukron kepada wartawan Rabu (9/12/2026).",
+"Menurut Sukron, para tersangka merupakan bagian dari rombongan perguruan silat yang berkonvoi dari Mojokerto Kota menuju Mojokerto Kabupaten. Peristiwa pertama terjadi di Jalan Raya Mojosari-Pacet, Desa Sampangagung, Kecamatan Kutorejo, sekitar pukul 01.30 WIB, menurut polisi.",
+"Korban yang mengalami buta permanen adalah warga Gresik yang sedang pulang dari kawasan wisata Pacet; ia dipukul menggunakan sebatang bambu hingga penglihatan mata kanannya rusak permanen, menurut keterangan polisi. Dua korban lain juga mengalami luka-luka.",
+"Keenam tersangka kini ditahan di Rumah Tahanan Polres Mojokerto. Polisi menerapkan pasal pengeroyokan bagi lima tersangka, sedangkan satu tersangka dikenakan pasal penganiayaan dengan ancaman maksimal lima tahun penjara, kata Sukron."],
+sources=[("LensaHukum - Polisi Tangkap Enam Pesilat Pelaku Penganiayaan di Mojokerto","https://lensahukum.co.id/polisi-tangkap-enam-pesilat-mojokerto"),("PosBali - Polisi Tangkap 6 Pesilat Usai Keroyok Warga Mojokerto","https://posbali.co.id/polisi-tangkap-pesilat-mojokerto")]),
+dict(slug="hasil-liga-champions-real-madrid-hajar-arsenal-4-2-mbappe",cat="Bola",color="#166534",
+title="Hasil Liga Champions: Mbappe Brace, Real Madrid Hajar Arsenal 4-2",
+desc="Real Madrid menang 4-2 atas Arsenal di Emirates pada matchday keenam Liga Champions, Kamis 10 Desember 2026 dini hari WIB; Kylian Mbappe mencetak dua gol dalam enam gol babak pertama.",
+paras=[
+"Real Madrid menghajar Arsenal 4-2 dalam matchday keenam Liga Champions di Emirates Stadium, Kamis (10/12/2026) dini hari WIB. Kylian Mbappe mencetak brace dalam laga yang menghadirkan enam gol seluruhnya di babak pertama, menurut Reuters.",
+"Madrid membuka keunggulan sangat cepat lewat Mbappe pada menit ke-2, lalu Yan Diomande menggandakan skor dua menit kemudian. Arsenal membalas melalui Martin Odegaard pada menit ke-13, tetapi Mbappe kembali mencetak gol pada menit ke-19 untuk membuat skor 3-1, menurut laporan pertandingan.",
+"Arsenal memperkecil ketertinggalan lewat sundulan Viktor Gyokeres pada menit ke-38. Namun Jude Bellingham memanfaatkan bola liar di masa injury time babak pertama untuk membawa Madrid unggul 4-2 saat turun minum, menurut Reuters.",
+"Di babak kedua Arsenal berusaha mengejar, tetapi Madrid mampu menjaga keunggulan hingga peluit akhir. Kemenangan ini membuat Madrid memenangi enam laga fase liga dan mengamankan tempat di babak 16 besar, menurut Reuters.",
+"Mbappe menjadi bintang kemenangan Madrid dengan dua golnya, sekaligus memperpanjang catatan golnya di Liga Champions musim ini. Arsenal, yang mengoleksi 11 poin dari enam laga, kini harus berjuang untuk finis di delapan besar fase liga, menurut data Opta yang dikutip The Analyst."],
+sources=[("Reuters - Mbappe Double Helps Real Madrid Beat Arsenal","https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-beat-arsenal-seal-last-16-place-2026-12-09/"),("The Analyst - Arsenal 2-4 Real Madrid Stats","https://theanalyst.com/articles/arsenal-vs-real-madrid-stats-champions-league-december-2026")]),
 ]
 def e(s): return html.escape(str(s),quote=True)
 def layout(title,desc,body,path="",article=False):
@@ -519,7 +549,7 @@ def build():
     f'nasional, bola, ekonomi, cuaca, dan layanan publik. Setiap artikel ditulis ulang secara orisinal dan dilengkapi tautan sumber.</p>{cards}')
     open(os.path.join(ROOT,"index.html"),"w").write(layout(
         f"Berita Viral Hari Ini {DATE}: Nasional, Bola, Ekonomi, Cuaca",
-        "Berita viral Indonesia hari ini 10 Desember 2026: Menkum sebut UU Perampasan Aset kemenangan rakyat, KAI pesan 8 KRL baru dari China, dan peringatan cuaca ekstrem Banten.",home))
+        "Berita viral Indonesia hari ini 10 Desember 2026: Real Madrid hajar Arsenal 4-2 lewat brace Mbappe, 6 pesilat Mojokerto ditangkap, dan 21 gudang Surabaya terbakar 12 jam.",home))
     tentang=("<article><h1>TENTANG BERITA VIRAL HARI INI</h1><p>Berita Viral Hari Ini merangkum topik yang ramai dicari "
     "masyarakat Indonesia setiap hari, mulai dari berita nasional, sepak bola, ekonomi, cuaca, hingga layanan publik.</p>"
     "<p>Artikel ditulis ulang dengan bahasa sendiri, mengatribusikan klaim kepada sumbernya, dan menyertakan tautan sumber "
