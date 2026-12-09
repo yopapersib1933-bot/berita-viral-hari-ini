@@ -404,6 +404,38 @@ paras=[
 "Pramono juga mengungkapkan tingginya minat masyarakat terhadap konser tersebut. Tiket untuk tiga hari penyelenggaraan disebut telah habis terjual dalam waktu kurang dari satu jam setelah penjualan dibuka, menurut pernyataannya.",
 "Pemerintah Provinsi DKI Jakarta disebut menyiapkan dukungan agar penyelenggaraan konser berjalan lancar, termasuk menghiasi sejumlah ikon ibu kota dengan nuansa ungu untuk menyambut BTS dan para penggemarnya, menurut laporan media. Angka Rp900 miliar itu masih berupa proyeksi pemerintah daerah, bukan hasil akhir setelah konser berlangsung."],
 sources=[("Validnews - Konser BTS Jakarta Diprediksi Hasilkan Rp900 Miliar","https://validnews.id/kultura/2026/12/09/konser-bts-jakarta-diprediksi-hasilkan-rp900-miliar-124100424"),("Kabar Jakarta - Konser BTS Tiga Hari, Jakarta Bidik Perputaran Ekonomi Rp900 Miliar","https://www.kabarjakarta.com/ekonomi-bisnis/konser-bts-tiga-hari-jakarta-bidik-perputaran-ekonomi-rp900-miliar")]),
+dict(slug="gempa-m53-pacitan-10-desember-2026-bmkg-tidak-tsunami",cat="Nasional",color="#991b1b",
+title="Gempa M 5,3 Guncang Pacitan Dini Hari Ini, BMKG: Tidak Berpotensi Tsunami",
+desc="Gempa magnitudo 5,3 mengguncang 87 km tenggara Pacitan, Jawa Timur, Kamis 10 Desember 2026 pukul 01.01 WIB dengan kedalaman 10 km, menurut BMKG.",
+paras=[
+"Gempa bumi bermagnitudo 5,3 mengguncang wilayah Pacitan, Jawa Timur, pada Kamis dini hari, 10 Desember 2026. Badan Meteorologi, Klimatologi, dan Geofisika atau BMKG mencatat gempa terjadi pukul 01.01.21 WIB, menurut informasi yang dipublikasikan melalui akun resmi BMKG.",
+"Pusat gempa berada di laut, sekitar 87 kilometer tenggara Pacitan, dengan kedalaman 10 kilometer. Koordinat episenter tercatat pada 8,89 derajat Lintang Selatan dan 111,44 derajat Bujur Timur, menurut data BMKG yang dikutip media.",
+"BMKG menyatakan gempa tersebut tidak berpotensi tsunami. Meski begitu, guncangannya dirasakan di sejumlah daerah, antara lain skala III MMI di Malang, II-III MMI di Pacitan dan Trenggalek, serta II MMI di Bantul, Kulonprogo, Nganjuk, Ponorogo, dan Tulungagung, menurut pembaruan data gempa dirasakan BMKG.",
+"Hingga laporan awal diterbitkan, belum tersedia keterangan mengenai kerusakan bangunan maupun korban jiwa akibat peristiwa tersebut, menurut laporan media pada Kamis pagi. Warga di wilayah yang merasakan guncangan diimbau tetap tenang dan memeriksa kondisi bangunan masing-masing.",
+"BMKG mengingatkan data awal gempa bersifat sementara dan dapat berubah seiring kelengkapan hasil pengolahan data yang lebih stabil. Masyarakat disarankan mengikuti informasi resmi BMKG dan tidak menyebarkan kabar yang belum terverifikasi mengenai dampak gempa."],
+sources=[("BSI News - Gempa M 5,3 Guncang Pacitan Jawa Timur","https://bsinews.id/gempa-m53-guncang-pacitan-jawa-timur"),("International Media - Gempa Magnitudo 5,3 Guncang Pacitan Jawa Timur","https://internationalmedia.co.id/gempa-magnitudo-53-guncang-pacitan-jawa-timur/")]),
+dict(slug="huawei-matepad-pro-12-inci-indonesia-harga-rp23999-juta",cat="Teknologi",color="#1d4ed8",
+title="Huawei MatePad Pro 12 Inci Resmi di Indonesia, Harga Rp23,999 Juta",
+desc="Huawei MatePad Pro 12 inci hadir di Indonesia mulai 11 Desember 2026 seharga Rp23.999.000 dengan layar OLED PaperMatte 3K 144 Hz dan fitur AI, menurut Huawei.",
+paras=[
+"Huawei resmi memperkenalkan tablet flagship MatePad Pro 12 inci untuk pasar Indonesia. Perangkat ini dijadwalkan hadir mulai 11 Desember 2026 dengan harga Rp23.999.000, menurut keterangan Huawei yang dikutip media teknologi.",
+"Tablet ini mengusung layar Flexible OLED PaperMatte berukuran 12 inci dengan resolusi 3K atau 3.036 x 1.952 piksel, refresh rate 144 Hz, dan kecerahan puncak 1.600 nits. Rasio layar terhadap bodinya mencapai 93 persen, menurut spesifikasi yang dirilis Huawei.",
+"Dari sisi desain, MatePad Pro 12 inci memiliki bodi full-metal unibody setipis 4,7 milimeter dengan bobot sekitar 454 gram. Performanya ditopang chipset Kirin T93 yang dipadukan dengan RAM 12 GB dan penyimpanan internal 512 GB, menurut laporan media.",
+"Kebutuhan dayanya diserahkan pada baterai 10.400 mAh dengan pengisian daya cepat 66 watt dan reverse charging hingga 40 watt. Huawei mengklaim baterai tersebut dapat menunjang pemutaran video lokal hingga 14,7 jam berdasarkan pengujian laboratorium perusahaan.",
+"Untuk fotografi, tersedia kamera belakang 50 MP dan kamera depan 12 MP. Tablet ini juga mendukung aksesori Huawei Glide Keyboard serta M-Pencil Pro, dan dilengkapi fitur AI untuk aplikasi perkantoran dan pencatatan, menurut Huawei.",
+"Selama periode promosi 11 Desember 2026 hingga 10 Januari 2027, Huawei menawarkan paket keuntungan pembelian dengan nilai total hingga sekitar Rp15,5 juta, sesuai syarat dan ketentuan yang berlaku, menurut keterangan perusahaan."],
+sources=[("91mobiles - Huawei MatePad Pro 12 Inci Resmi di Indonesia","https://www.91mobiles.com/id/hub/huawei-matepad-pro-12-inci-resmi-di-indonesia-punya-layar-oled-papermatte-12-inci-dan-fitur-ai/"),("Telset.id - Huawei MatePad Pro 12 Meluncur, Harga Rp23,9 Juta","https://telset.id/gizmo/huawei-matepad-pro-12-meluncur-11-desember-produktivitas-ai-rp239-juta")]),
+dict(slug="gerindra-ingatkan-amran-sugiono-jangan-saingi-prabowo-2029",cat="Politik",color="#065f46",
+title="Gerindra Ingatkan Amran dan Sugiono Jangan Berbalik Saingi Prabowo pada 2029",
+desc="Ketua Fraksi Gerindra MPR Habiburokhman meminta dua calon wapres, Andi Amran Sulaiman dan Sugiono, tidak menjadikan jabatan wapres sebagai alat menyaingi Prabowo.",
+paras=[
+"Partai Gerindra mengingatkan dua calon wakil presiden yang diajukan Presiden Prabowo Subianto ke MPR agar tidak membangun ambisi politik untuk menjadi pesaingnya pada Pemilihan Presiden 2029. Peringatan itu disampaikan Ketua Fraksi Gerindra MPR RI Habiburokhman kepada wartawan pada Rabu, 9 Desember 2026, menurut laporan media.",
+"Dua nama yang dimaksud adalah Menteri Pertanian Andi Amran Sulaiman dan Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan Sugiono. Habiburokhman berharap siapa pun yang terpilih menjadi wakil presiden tetap menjaga dukungan terhadap kepemimpinan Prabowo, kata Habiburokhman.",
+"Habiburokhman mengingatkan adanya pengalaman politik ketika sejumlah tokoh yang sebelumnya memperoleh dukungan penuh dari Prabowo justru beralih menjadi pesaingnya. Ia menyebut sejarah mencatat tokoh-tokoh yang mendapat dukungan penuh Prabowo tetapi di kemudian hari menjadi pesaing antagonis, menurut pernyataannya.",
+"Gerindra juga meminta posisi wakil presiden tidak dimanfaatkan untuk membangun kekuatan politik yang berseberangan dengan presiden. Habiburokhman menegaskan jabatan wapres jangan dijadikan alat mengonsolidasikan kekuatan politik selain untuk mendukung kebijakan Prabowo, ujarnya.",
+"Menurut Habiburokhman, loyalitas kepada Prabowo merupakan syarat penting bagi wakil presiden terpilih. Wapres mendatang diharapkan benar-benar menjadi mitra presiden dalam menjalankan pemerintahan hingga akhir masa jabatan, menurut Gerindra.",
+"Adapun sidang paripurna MPR untuk memilih wakil presiden pengganti Gibran Rakabuming Raka dijadwalkan berlangsung pada Jumat, 11 Desember 2026. Hingga Rabu, 9 Desember 2026, jabatan Wakil Presiden RI masih belum terisi, menurut laporan media."],
+sources=[("Holopis - Gerindra Ingatkan Amran dan Sugiono Jangan Berbalik Lawan Prabowo","https://holopis.com/2026/12/09/singgung-pengkhianatan-politik-gerindra-ingatkan-amran-dan-sugiono-jangan-berbalik-lawan-prabowo/"),("Lima Pagi - Gerindra Minta Dua Cawapres Tak Saingi Prabowo pada 2029","https://www.limapagi.id/gerindra-cawapres-prabowo-pilpres-2029")]),
 ]
 def e(s): return html.escape(str(s),quote=True)
 def layout(title,desc,body,path="",article=False):
@@ -457,7 +489,7 @@ def build():
     f'nasional, bola, ekonomi, cuaca, dan layanan publik. Setiap artikel ditulis ulang secara orisinal dan dilengkapi tautan sumber.</p>{cards}')
     open(os.path.join(ROOT,"index.html"),"w").write(layout(
         f"Berita Viral Hari Ini {DATE}: Nasional, Bola, Ekonomi, Cuaca",
-        "Berita viral Indonesia hari ini 10 Desember 2026: kental manis sachet viral di menu MBG, KPK periksa eks Kepala BNPB Suharyanto, dan konser BTS Jakarta diproyeksi Rp900 miliar.",home))
+        "Berita viral Indonesia hari ini 10 Desember 2026: gempa M 5,3 guncang Pacitan, Huawei MatePad Pro 12 inci resmi di Indonesia, dan Gerindra ingatkan Amran-Sugiono jangan saingi Prabowo.",home))
     tentang=("<article><h1>TENTANG BERITA VIRAL HARI INI</h1><p>Berita Viral Hari Ini merangkum topik yang ramai dicari "
     "masyarakat Indonesia setiap hari, mulai dari berita nasional, sepak bola, ekonomi, cuaca, hingga layanan publik.</p>"
     "<p>Artikel ditulis ulang dengan bahasa sendiri, mengatribusikan klaim kepada sumbernya, dan menyertakan tautan sumber "
