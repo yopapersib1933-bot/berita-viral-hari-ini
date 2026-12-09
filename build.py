@@ -275,6 +275,36 @@ paras=[
 "Hingga laporan awal diterbitkan, proses pemadaman masih berlangsung. Penyebab kebakaran maupun ada atau tidaknya korban dalam peristiwa tersebut belum diketahui.",
 "Warga di sekitar kawasan pergudangan diimbau menjauhi lokasi dan memberi ruang bagi petugas pemadam yang bekerja. Informasi resmi lanjutan mengenai penyebab, luas area terbakar, dan kerugian masih menunggu keterangan BPBD dan Damkar Kabupaten Tangerang."],
 sources=[("Liputan6 via Scrollink Media - Gudang di Kosambi Tangerang Terbakar","https://m.scrollinkmedia.com/id/news/detail/22807380")]),
+dict(slug="xiaomi-18-pro-series-resmi-indonesia-harga-rp18-juta",cat="Teknologi",color="#ea580c",
+title="Xiaomi 18 Pro Series Resmi di Indonesia, Harga Promo Mulai Rp18,4 Juta",
+desc="Xiaomi 18 Pro dan 18 Pro Max resmi meluncur di Jakarta 9 Desember 2026 dengan kamera Leica Dual-200MP dan layar belakang; harga promo mulai Rp18.499.000.",
+paras=[
+"Xiaomi resmi memperkenalkan Xiaomi 18 Pro Series di Jakarta pada Rabu (9/12/2026). Lini flagship itu terdiri dari Xiaomi 18 Pro dan Xiaomi 18 Pro Max, menurut laporan Telset.id dan sejumlah media teknologi.",
+"Kedua model membawa layar belakang atau Back Display berbasis AI serta sistem kamera Leica Dual-200MP. Xiaomi 18 Pro memakai layar utama 6,4 inci, sedangkan versi Pro Max berukuran 6,9 inci, menurut laporan peluncuran.",
+"Untuk performa, Xiaomi 18 Pro ditenagai Snapdragon 8 Elite Gen 6, sementara Xiaomi 18 Pro Max memakai Snapdragon 8 Elite Extreme Gen 6. Baterainya masing-masing 6.000 mAh dengan pengisian kabel 90W dan 7.050 mAh dengan pengisian kabel 100W, menurut laporan media.",
+"Soal harga, Xiaomi 18 Pro 12/256 GB dibanderol Rp20.999.000 dan Xiaomi 18 Pro Max 12/256 GB Rp24.999.000. Selama promo 9-13 Desember 2026, harganya masing-masing menjadi Rp18.499.000 dan Rp21.999.000 di kanal tertentu, menurut laporan Selular.ID.",
+"Periode pemesanan awal berlangsung 9-17 Desember 2026 dan pengiriman unit dijadwalkan mulai 18 Desember 2026. Pembeli disarankan memeriksa kanal resmi Xiaomi dan ketentuan promo, karena harga khusus dapat berbeda antarplatform."],
+sources=[("Telset.id - Xiaomi 18 Pro Series Resmi Meluncur, Back Display dan Leica 200MP","https://telset.id/gizmo/xiaomi-18-pro-series-resmi-meluncur-bawa-back-display-dan-leica-dual-200mp"),("Selular.ID - Xiaomi 18 Pro Series Harga Mulai Belasan Juta","https://selular.id/2026/12/xiaomi-18-pro-series-sah-jadi-flagship-termurah-saat-ini-harga-mulai-belasan-juta/")]),
+dict(slug="mogok-tahu-tempe-dki-batal-operasi-pasar-kedelai",cat="Ekonomi",color="#047857",
+title="Mogok Tahu Tempe di DKI Batal, Pemerintah Gelar Operasi Pasar Kedelai",
+desc="Produsen tahu tempe DKI Jakarta membatalkan rencana mogok 14-16 Desember 2026 setelah operasi pasar kedelai; Mendag menyiapkan insentif Rp2.000 per kg.",
+paras=[
+"Rencana penghentian produksi tahu dan tempe di DKI Jakarta pada 14-16 Desember 2026 resmi dibatalkan. Keputusan itu tertuang dalam surat pemberitahuan Pengurus Puskopti DKI Jakarta bertanggal 9 Desember 2026, menurut laporan media yang mengutip Detik Finance.",
+"Pembatalan diambil setelah pemerintah melalui Badan Pangan Nasional dan Kementerian Pertanian bekerja sama dengan importir kedelai mengadakan operasi pasar untuk menekan kenaikan harga bahan baku, menurut laporan tersebut. Anggota koperasi dipersilakan kembali berproduksi dan berjualan seperti biasa.",
+"Sekretaris Jenderal Gakoptindo Wibowo Nurcahyo menyebut ada Gerakan Pangan Murah kedelai dari pemerintah dan importir untuk anggota Kopti se-DKI dengan harga Rp11.000 per kilogram, yang menjadi pertimbangan pembatalan mogok, menurut kutipan media.",
+"Di sisi lain, Menteri Perdagangan Budi Santoso mengatakan harga kedelai global hingga Oktober 2026 naik 19,8 persen dibanding awal tahun. Pemerintah menyiapkan insentif Rp2.000 per kilogram melalui skema SPHP apabila harga melampaui harga acuan Rp12.000 per kilogram, kata Budi di Kompleks Parlemen, Jakarta, Rabu (9/12/2026).",
+"Kenaikan biaya produksi sebelumnya mendorong penyesuaian harga tempe di tingkat perajin, antara lain dari Rp5.000 menjadi Rp6.000 per kilogram menurut surat edaran Puskopti DKI 2 Desember 2026. Jadwal dan titik operasi pasar lanjutan masih dibahas pemerintah bersama Bapanas."],
+sources=[("Lensa Hukum - Produsen Tahu Tempe DKI Jakarta Batalkan Mogok Produksi","https://lensahukum.co.id/produsen-tahu-tempe-batalkan-mogok"),("NTV News - Mendag Siapkan Operasi Pasar untuk Jaga Stabilitas Harga Kedelai","https://www.ntvnews.id/news/01130012/mendag-siapkan-operasi-pasar-untuk-jaga-stabilitas-harga-kedelai")]),
+dict(slug="psim-menang-derbi-diy-pss-sleman-2-1-vidal",cat="Bola",color="#166534",
+title="PSIM Menang Derbi DIY 2-1 atas PSS Sleman, Vidal Cetak Dua Gol",
+desc="PSIM Yogyakarta mengalahkan PSS Sleman 2-1 pada Derbi DIY pekan ke-13 Super League 2026/2027, Rabu 9 Desember 2026, lewat dua gol Ezequiel Vidal.",
+paras=[
+"PSIM Yogyakarta memenangi Derbi Daerah Istimewa Yogyakarta (DIY) setelah mengalahkan PSS Sleman dengan skor 2-1 pada pekan ke-13 Super League 2026/2027. Pertandingan berlangsung di Stadion Sultan Agung, Bantul, Rabu (9/12/2026) sore WIB, menurut laporan sejumlah media olahraga.",
+"Dua gol kemenangan Laskar Mataram diborong Ezequiel Vidal. Gol pertama lahir pada menit ke-25 setelah memanfaatkan kemelut di depan gawang PSS, membuat PSIM unggul 1-0 hingga turun minum, menurut laporan Espos.id.",
+"Vidal menggandakan keunggulan pada menit ke-65. Ia menuntaskan umpan Raka Cahyana dari sisi kanan dengan tendangan keras yang tidak mampu diantisipasi kiper PSS, Pedro Caracoci, menurut laporan media.",
+"PSS Sleman hanya mampu memperkecil ketertinggalan pada masa tambahan waktu melalui Christophe Nduwarugira. Gol itu membuat skor menjadi 2-1 dan bertahan sampai peluit panjang, menurut laporan pertandingan.",
+"Kemenangan ini memberi tambahan tiga poin penting bagi PSIM yang tengah berjuang memperbaiki posisi di klasemen. Pada laga lain Rabu sore, Java United dilaporkan menang 3-0 atas Arema FC di Stadion Kanjuruhan, Malang."],
+sources=[("Espos.id - Derby DIY: PSIM Kalahkan PSS Sleman 2-1, Vidal Cetak Brace","https://sport.espos.id/derby-diy-psim-kalahkan-pss-sleman-2-1-vidal-cetak-brace-2274155"),("Astakom - PSIM Menangi Derbi DIY, Java United Sikat Arema","https://astakom.com/2026/12/09/psim-menangi-derbi-diy-java-united-sikat-arema")]),
 ]
 def e(s): return html.escape(str(s),quote=True)
 def layout(title,desc,body,path="",article=False):
@@ -328,7 +358,7 @@ def build():
     f'nasional, bola, ekonomi, cuaca, dan layanan publik. Setiap artikel ditulis ulang secara orisinal dan dilengkapi tautan sumber.</p>{cards}')
     open(os.path.join(ROOT,"index.html"),"w").write(layout(
         f"Berita Viral Hari Ini {DATE}: Nasional, Bola, Ekonomi, Cuaca",
-        "Berita viral Indonesia hari ini 9 Desember 2026: kebakaran gudang Kosambi Tangerang malam ini, jambret viral Gunung Sahari tabrak ojol, dan MK tolak pembalut bebas PPN.",home))
+        "Berita viral Indonesia hari ini 9 Desember 2026: PSIM menang Derbi DIY 2-1 atas PSS Sleman, mogok tahu tempe DKI batal, dan Xiaomi 18 Pro Series resmi di Indonesia.",home))
     tentang=("<article><h1>TENTANG BERITA VIRAL HARI INI</h1><p>Berita Viral Hari Ini merangkum topik yang ramai dicari "
     "masyarakat Indonesia setiap hari, mulai dari berita nasional, sepak bola, ekonomi, cuaca, hingga layanan publik.</p>"
     "<p>Artikel ditulis ulang dengan bahasa sendiri, mengatribusikan klaim kepada sumbernya, dan menyertakan tautan sumber "
