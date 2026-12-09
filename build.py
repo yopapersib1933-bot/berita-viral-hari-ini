@@ -6,6 +6,34 @@ BASE="https://yopapersib1933-bot.github.io/berita-viral-hari-ini"
 ROOT=os.path.dirname(os.path.abspath(__file__))
 DATE="9 Desember 2026"; ISO="2026-12-09"
 A=[
+dict(slug="kombes-iman-kaus-acab-bantah-makar",cat="Nasional",color="#991b1b",
+title="Kombes Iman Bantah Kaus ACAB untuk Makar, Kuasa Hukum Sebut Bentuk Kecewa",
+desc="Kuasa hukum Kombes Iman Imanuddin membantah kaus ACAB dibuat untuk mobilisasi massa atau makar; kaus itu disebut ungkapan kecewa setelah mutasi.",
+paras=[
+"Mantan Direktur Reserse Kriminal Umum Polda Metro Jaya Kombes Iman Imanuddin membantah ratusan kaus bertuliskan ACAB dibuat untuk melakukan makar terhadap Presiden Prabowo Subianto. Bantahan itu disampaikan kuasa hukumnya, Petrus Selestinus, kepada wartawan dan dikutip sejumlah media pada Rabu (9/12/2026).",
+"Menurut Petrus, kaus ACAB dan salam tiga jari dibuat setelah Iman dimutasi dari Polda Metro Jaya ke Lemdiklat Polri. Pembuatannya disebut sebagai bentuk kekecewaan kepada pimpinan Polri dan sejumlah rekan seangkatan di Akpol dan Sespim yang dinilai tidak membantu dirinya.",
+"Petrus juga membantah kaus tersebut disiapkan untuk mobilisasi massa demonstrasi. Ia mengatakan kaus itu rencananya dibagikan kepada sopir yang melintas di wilayah Jawa Barat sebagai pelampiasan kekesalan, karena Iman saat itu masih berstatus anggota Polri aktif.",
+"Keterangan kuasa hukum berbeda dengan dugaan penyidik. Kepala Bareskrim Polri Komjen Asep Safrudin sebelumnya menyatakan Iman diduga memesan 500 kaus bermotif tiga jari yang direncanakan dipakai dalam kegiatan demonstrasi, menurut laporan media.",
+"Iman merupakan satu dari enam tersangka dugaan makar yang diumumkan Bareskrim. Petrus menyatakan kliennya kaget ditetapkan sebagai tersangka, membantah terlibat makar, dan mempertanyakan bukti keterlibatannya. Status tersebut adalah dugaan penyidik dan proses hukumnya masih berjalan, bukan putusan pengadilan."],
+sources=[("Lapor.co.id - Kombes Iman Ngaku Bikin Kaus ACAB Bentuk Kecewa ke Kapolri Suyudi","https://lapor.co.id/berita/kombes-iman-ngaku-bikin-kaus-acab-bentuk-kecewa-ke-kapolri-suyudi"),("Literasi Hukum - Kuasa Hukum: Kaus ACAB Kombes Iman Dibuat karena Kecewa Dimutasi","https://literasihukum.com/berita/kaus-acab-kombes-iman-imanuddin-kecewa-mutasi")]),
+dict(slug="kpi-panggil-pagi-pagi-ambyar-trans-tv",cat="Hiburan",color="#be185d",
+title="KPI Siapkan Pemanggilan Tim Pagi-Pagi Ambyar Trans TV soal Dugaan Pelanggaran",
+desc="KPI menyiapkan pemanggilan penanggung jawab dan pengisi acara Pagi-Pagi Ambyar Trans TV terkait dugaan pelanggaran P3SPS dalam tayangan 2 Desember 2026.",
+paras=[
+"Komisi Penyiaran Indonesia atau KPI menyiapkan pemanggilan penanggung jawab program Pagi-Pagi Ambyar Trans TV beserta para pengisi acaranya. Langkah itu diambil setelah KPI menemukan dugaan pelanggaran Pedoman Perilaku Penyiaran dan Standar Program Siaran atau P3SPS, menurut keterangan KPI yang dilaporkan media pada 9 Desember 2026.",
+"Persoalan tersebut berkaitan dengan ucapan atau candaan pembawa acara dalam tayangan yang disiarkan Rabu (2/12/2026). Kritik warganet terutama diarahkan pada candaan kepada mantan anggota JKT48 Indira Putri Seruni yang dinilai tidak pantas, merendahkan perempuan, dan mengandung konotasi seksual.",
+"Koordinator Bidang Pengawasan Isi Siaran KPI Pusat Amin Shabana mengatakan pemanggilan bertujuan meminta pertanggungjawaban pihak terkait atas pernyataan yang muncul dalam tayangan. KPI berharap lembaga penyiaran mengikutsertakan talent atau pengisi acara yang terlibat untuk hadir.",
+"Hingga berita ini ditulis, KPI masih menyiapkan proses pemanggilan dan belum mengumumkan sanksi. Dugaan pelanggaran tersebut masih harus melalui proses klarifikasi, sehingga pembaca perlu menunggu keputusan resmi KPI."],
+sources=[("LimaPagi - KPI Panggil Tim Pagi-Pagi Ambyar Trans TV atas Dugaan Pelanggaran","https://www.limapagi.id/kpi-panggil-tim-pagi-pagi-ambyar"),("InfoNasional - KPI Panggil Tim Pagi-Pagi Ambyar Trans TV Terkait Dugaan Pelanggaran","https://www.infonasional.com/kpi-panggil-tim-pagi-pagi-ambyar")]),
+dict(slug="sby-pemilihan-wapres-kedaulatan-anggota-mpr",cat="Politik",color="#6d28d9",
+title="SBY: Pemilihan Wapres di MPR Kedaulatan Anggota, Bukan Partai Politik",
+desc="SBY menegaskan pemilihan wapres pada Paripurna MPR 11 Desember 2026 adalah kedaulatan masing-masing anggota MPR, bukan kedaulatan partai politik.",
+paras=[
+"Presiden keenam RI Susilo Bambang Yudhoyono atau SBY ikut angkat suara soal pemilihan wakil presiden dalam Sidang Paripurna MPR pada 11 Desember 2026. Menurut SBY, pengisian kekosongan jabatan wapres melalui MPR merupakan hak dan kewenangan masing-masing anggota MPR, bukan kedaulatan partai politik.",
+"Pernyataan itu disampaikan SBY dalam video di kanal YouTube pribadinya pada Senin (7/12/2026) dan dikutip sejumlah media pada 8-9 Desember 2026. Ia menjelaskan pemilihan langsung oleh rakyat dan pemilihan di tengah masa jabatan oleh MPR sama-sama diatur konstitusi sehingga memiliki legitimasi.",
+"SBY mengakui adanya garis kebijakan partai politik, tetapi menekankan mandat konstitusional berada di tangan anggota MPR yang terdiri dari anggota DPR dan DPD sebagai representasi rakyat. Ia mengingatkan anggota MPR agar mendengar aspirasi publik dan tidak mereduksi proses tersebut menjadi transaksi politik segelintir elite.",
+"Dua nama calon wakil presiden yang dilaporkan diajukan Presiden Prabowo Subianto adalah Andi Amran Sulaiman dan Sugiono. Dalam pernyataan yang dikutip media, SBY tidak menyatakan dukungan kepada salah satu nama tersebut."],
+sources=[("NTV News - Jelang Pemilihan Wapres 11 Desember, SBY Minta MPR Dengar Suara Rakyat","https://www.ntvnews.id/news/01129707/jelang-pemilihan-wapres-11-desember-sby-minta-mpr-dengar-suara-rakyat"),("Politik Indonesia - Jelang Paripurna MPR 11 Desember, SBY Tegaskan Pemilihan Wapres Bukan Urusan Partai","https://www.politikindonesia.id/jelang-paripurna-mpr-11-desember-sby-tegaskan-pemilihan-wapres-bukan-urusan-partai")]),
 dict(slug="cellebrite-kasus-dugaan-makar-listyo-sigit",cat="Nasional",color="#b91c1c",
 title="Apa Itu Cellebrite yang Disita di Kasus Dugaan Makar Listyo Sigit?",
 desc="Polri menyita tiga set Cellebrite dalam kasus dugaan makar Listyo Sigit. Ini fungsi alat forensik digital itu dan barang bukti lain menurut Bareskrim.",
@@ -100,6 +128,7 @@ sources=[("KuninganID - Puan Beri Sinyal Megawati Bertemu Prabowo","https://kuni
 ]
 def e(s): return html.escape(str(s),quote=True)
 def layout(title,desc,body,path="",article=False):
+    title=title.upper()
     can=f"{BASE}/{path}"; pre="../" if article else ""
     schema=""
     if article:
@@ -109,7 +138,7 @@ def layout(title,desc,body,path="",article=False):
         schema='<script type="application/ld+json">'+json.dumps(d,ensure_ascii=False)+"</script>"
     return (f'<!doctype html><html lang="id"><head><meta charset="utf-8">'
     f'<meta name="viewport" content="width=device-width,initial-scale=1">'
-    f'<title>{e(title)} | Berita Viral Hari Ini</title><meta name="description" content="{e(desc)}">'
+    f'<title>{e(title)} | BERITA VIRAL HARI INI</title><meta name="description" content="{e(desc)}">'
     f'<link rel="canonical" href="{can}"><meta property="og:title" content="{e(title)}">'
     f'<meta property="og:description" content="{e(desc)}"><meta property="og:type" content="{"article" if article else "website"}">'
     f'<link rel="stylesheet" href="{pre}assets/style.css">{schema}</head><body>'
@@ -135,28 +164,28 @@ def build():
     cards=""
     for i,a in enumerate(A):
         rel=[x for j,x in enumerate(A) if j!=i][:3]
-        relhtml="".join(f'<li><a href="{x["slug"]}.html">{e(x["title"])}</a></li>' for x in rel)
+        relhtml="".join(f'<li><a href="{x["slug"]}.html">{e(x["title"].upper())}</a></li>' for x in rel)
         src="".join(f'<li><a href="{e(u)}" rel="noopener noreferrer" target="_blank">{e(n)}</a></li>' for n,u in a["sources"])
         paras="".join(f"<p>{e(p)}</p>" for p in a["paras"])
-        body=(f'<article><p class="tag">{e(a["cat"])} • {DATE}</p><h1>{e(a["title"])}</h1>{banner(a)}'
+        body=(f'<article><p class="tag">{e(a["cat"])} • {DATE}</p><h1>{e(a["title"].upper())}</h1>{banner(a)}'
         f'<p><strong>{e(a["desc"])}</strong></p>{paras}<h2>Sumber</h2><ul>{src}</ul>'
         f'<h2>Berita viral lainnya</h2><ul>{relhtml}</ul></article>')
         open(os.path.join(adir,a["slug"]+".html"),"w").write(
             layout(a["title"],a["desc"],body,f'articles/{a["slug"]}.html',True))
         cards+=(f'<div class="card"><p class="tag">{e(a["cat"])} • {DATE}</p>'
-        f'<h2><a href="articles/{a["slug"]}.html">{e(a["title"])}</a></h2><p>{e(a["desc"])}</p></div>')
-    home=(f'<h1>Berita Viral Hari Ini, {DATE}</h1><p>Berita paling ramai dicari di Indonesia hari ini: '
+        f'<h2><a href="articles/{a["slug"]}.html">{e(a["title"].upper())}</a></h2><p>{e(a["desc"])}</p></div>')
+    home=(f'<h1>BERITA VIRAL HARI INI, {DATE.upper()}</h1><p>Berita paling ramai dicari di Indonesia hari ini: '
     f'nasional, bola, ekonomi, cuaca, dan layanan publik. Setiap artikel ditulis ulang secara orisinal dan dilengkapi tautan sumber.</p>{cards}')
     open(os.path.join(ROOT,"index.html"),"w").write(layout(
         f"Berita Viral Hari Ini {DATE}: Nasional, Bola, Ekonomi, Cuaca",
-        "Berita viral Indonesia hari ini 9 Desember 2026: Cellebrite, jadwal Persib, BSU, cuaca BMKG, Persija, rupiah, dan harga emas.",home))
-    tentang=("<article><h1>Tentang Berita Viral Hari Ini</h1><p>Berita Viral Hari Ini merangkum topik yang ramai dicari "
+        "Berita viral Indonesia hari ini 9 Desember 2026: kaus ACAB Kombes Iman, KPI Pagi-Pagi Ambyar, SBY soal wapres, Cellebrite, jadwal Persib, dan BSU.",home))
+    tentang=("<article><h1>TENTANG BERITA VIRAL HARI INI</h1><p>Berita Viral Hari Ini merangkum topik yang ramai dicari "
     "masyarakat Indonesia setiap hari, mulai dari berita nasional, sepak bola, ekonomi, cuaca, hingga layanan publik.</p>"
     "<p>Artikel ditulis ulang dengan bahasa sendiri, mengatribusikan klaim kepada sumbernya, dan menyertakan tautan sumber "
     "agar pembaca dapat memeriksa laporan aslinya. Kami tidak mengklaim sebagai media arus utama dan menyarankan pembaca "
     "mengikuti pengumuman resmi untuk keputusan penting.</p></article>")
     open(os.path.join(ROOT,"tentang.html"),"w").write(layout("Tentang Kami","Tentang Berita Viral Hari Ini dan cara kami merangkum berita dengan sumber.",tentang,"tentang.html"))
-    privasi=("<article><h1>Kebijakan Privasi</h1><p>Situs ini adalah halaman statis dan tidak meminta pembaca membuat akun "
+    privasi=("<article><h1>KEBIJAKAN PRIVASI</h1><p>Situs ini adalah halaman statis dan tidak meminta pembaca membuat akun "
     "atau mengirim data pribadi. Tautan sumber mengarah ke situs pihak ketiga yang memiliki kebijakan privasi masing-masing.</p>"
     "<p>Bila iklan atau analitik ditambahkan di kemudian hari, kebijakan ini akan diperbarui untuk menjelaskan layanan yang digunakan.</p></article>")
     open(os.path.join(ROOT,"privasi.html"),"w").write(layout("Kebijakan Privasi","Kebijakan privasi Berita Viral Hari Ini.",privasi,"privasi.html"))
