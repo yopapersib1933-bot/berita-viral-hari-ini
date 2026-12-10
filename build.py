@@ -496,6 +496,37 @@ paras=[
 "Di babak kedua Arsenal berusaha mengejar, tetapi Madrid mampu menjaga keunggulan hingga peluit akhir. Kemenangan ini membuat Madrid memenangi enam laga fase liga dan mengamankan tempat di babak 16 besar, menurut Reuters.",
 "Mbappe menjadi bintang kemenangan Madrid dengan dua golnya, sekaligus memperpanjang catatan golnya di Liga Champions musim ini. Arsenal, yang mengoleksi 11 poin dari enam laga, kini harus berjuang untuk finis di delapan besar fase liga, menurut data Opta yang dikutip The Analyst."],
 sources=[("Reuters - Mbappe Double Helps Real Madrid Beat Arsenal","https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-beat-arsenal-seal-last-16-place-2026-12-09/"),("The Analyst - Arsenal 2-4 Real Madrid Stats","https://theanalyst.com/articles/arsenal-vs-real-madrid-stats-champions-league-december-2026")]),
+dict(slug="harbolnas-2026-dimulai-hari-ini-target-rp40-triliun",cat="Ekonomi",color="#047857",
+title="Harbolnas 2026 Dimulai Hari Ini, Target Transaksi Rp40 Triliun",
+desc="Hari Belanja Online Nasional atau Harbolnas 2026 berlangsung 10-16 Desember 2026 dengan target transaksi Rp40 triliun, naik 5-10 persen dari capaian 2025 sebesar Rp36,4 triliun, kata Mendag Budi Santoso.",
+paras=[
+"Hari Belanja Online Nasional atau Harbolnas 2026 resmi dimulai hari ini, Kamis (10/12/2026), dan berlangsung selama tujuh hari hingga 16 Desember 2026. Pemerintah menargetkan nilai transaksi mencapai Rp40 triliun, menurut Menteri Perdagangan Budi Santoso.",
+"Target tersebut meningkat sekitar 5 sampai 10 persen dibandingkan realisasi Harbolnas 2025 yang mencapai Rp36,4 triliun, kata Budi. Harbolnas tahun ini merupakan hasil kolaborasi Kementerian Perdagangan dengan kementerian dan lembaga terkait serta Asosiasi E-Commerce Indonesia atau idEA, menurut laporan media.",
+"Dari tujuh hari penyelenggaraan, enam hari di antaranya dikhususkan untuk promosi produk lokal dengan tagar Pilih Lokal untuk Nusantara, kata Budi saat peluncuran Harbolnas 2026 di Jakarta pada Jumat (4/12/2026). Pemerintah juga melibatkan lebih dari 1.200 pelaku usaha digital, menurut laporan media.",
+"Harbolnas diharapkan menjadi salah satu pendorong konsumsi masyarakat dan pertumbuhan ekonomi nasional pada kuartal IV-2026, menurut pemerintah. Menteri Koordinator Bidang Perekonomian Airlangga Hartarto sebelumnya menyebut Harbolnas sebagai salah satu strategi mendorong pertumbuhan ekonomi akhir tahun.",
+"Konsumen diimbau membandingkan harga dan membaca syarat promo sebelum bertransaksi, serta berbelanja hanya melalui platform dan tautan resmi. Waspadai tautan diskon palsu yang meminta data pribadi atau kode OTP dengan mengatasnamakan Harbolnas."],
+sources=[("Kemenko Perekonomian - Harbolnas 2026 Resmi Dibuka Target Transaksi Rp40 Triliun","https://ekon.go.id/publikasi/detail/7285/dukung-daya-beli-masyarakat-dan-perluas-pasar-produk-lokal-harbolnas-2026-resmi-dibuka-dengan-target-transaksi-rp40-triliun"),("Investor Daily - Harbolnas 2026 Bidik Transaksi Rp40 Triliun","https://investor.id/business/464549/harbolnas-2026-bidik-transaksi-rp-40-triliun")]),
+dict(slug="ancol-gratis-nataru-2026-syarat-reservasi-tiket",cat="Layanan",color="#be185d",
+title="Ancol Gratis saat Nataru 2026, Ini Tanggal dan Syarat Reservasinya",
+desc="Tiket masuk kawasan Ancol gratis pada 24, 25 Desember 2026 dan 1 Januari 2027; pengunjung wajib reservasi online paling lambat H-1 dan satu email maksimal tiga tiket, menurut pengelola Ancol.",
+paras=[
+"Taman Impian Jaya Ancol menyiapkan program tiket masuk kawasan gratis selama tiga hari untuk menyambut libur Natal 2026 dan Tahun Baru 2027. Program ini berlaku pada 24 dan 25 Desember 2026 serta 1 Januari 2027, menurut pengelola Ancol.",
+"Meski gratis, pengunjung tidak bisa langsung datang tanpa pemesanan. Calon wisatawan wajib melakukan reservasi secara online melalui situs resmi Ancol paling lambat satu hari sebelum tanggal kunjungan, menurut ketentuan pengelola.",
+"Jadwal reservasi berbeda untuk tiap tanggal kunjungan: kunjungan 24 Desember 2026 direservasi pada 22-23 Desember, kunjungan 25 Desember direservasi pada 23-24 Desember, dan kunjungan 1 Januari 2027 direservasi pada 30-31 Desember 2026, menurut pengelola Ancol.",
+"Setiap alamat email hanya dapat digunakan untuk reservasi maksimal tiga tiket gratis. Tiket gratis hanya berlaku untuk akses masuk orang ke kawasan Ancol dan tidak termasuk tiket kendaraan maupun tiket unit rekreasi seperti wahana di dalamnya, menurut pengelola.",
+"Program ini sejalan dengan kebijakan Pemerintah Provinsi DKI Jakarta yang menggratiskan sejumlah destinasi wisata selama libur Nataru. Gubernur DKI Jakarta Pramono Anung juga menetapkan tarif transportasi publik Jakarta sebesar Rp1 pada 24, 25, dan 31 Desember 2026 serta 1 Januari 2027, menurut laporan media."],
+sources=[("Ancol - Liburan Seru Masuk Ancol Gratis","https://www.ancol.com/promo/liburan-seru-masuk-ancol-gratis"),("Investor Trust - Pramono Gratiskan Tiket Masuk Ancol hingga TMII selama Libur Nataru","https://investortrust.id/national/125039/pramono-gratiskan-tiket-masuk-ancol-hingga-tmii-selama-libur-nataru")]),
+dict(slug="hasil-liga-champions-dortmund-comeback-inter-2-1-beier",cat="Bola",color="#166534",
+title="Hasil Liga Champions: Gol Beier Menit Akhir, Dortmund Comeback Hajar Inter 2-1",
+desc="Borussia Dortmund menang comeback 2-1 atas Inter Milan di Liga Champions, Kamis 10 Desember 2026 dini hari WIB; Maximilian Beier mencetak gol kemenangan di masa injury time.",
+paras=[
+"Borussia Dortmund menang dramatis 2-1 atas Inter Milan dalam matchday keenam Liga Champions di Signal Iduna Park, Kamis (10/12/2026) dini hari WIB. Gol Maximilian Beier di masa injury time memastikan comeback tuan rumah, menurut laporan pertandingan.",
+"Inter lebih dulu unggul pada menit ke-44 lewat Federico Dimarco. Gol itu lahir dari umpan tumit brilian Lautaro Martinez yang diteruskan Dimarco dengan tembakan kaki kiri ke pojok gawang, menurut laporan media.",
+"Dortmund menyamakan kedudukan pada menit ke-63 melalui penalti Serhou Guirassy. Penalti diberikan setelah kiper Inter Josep Martinez menerjang Beier saat keluar menyambut bola, dan Guirassy mengeksekusinya ke pojok atas gawang untuk gol kelimanya di fase liga musim ini, menurut laporan pertandingan.",
+"Saat laga tampak akan berakhir imbang, Fabio Silva melepaskan umpan silang mendatar di kotak penalti pada masa injury time dan Beier yang tidak terkawal menyambarnya menjadi gol kemenangan 2-1 untuk Dortmund, menurut laporan media.",
+"Kemenangan ini membuat Dortmund mengoleksi 13 poin dari enam laga dan naik ke posisi enam klasemen fase liga, sedangkan Inter tertahan dengan sembilan poin dan turun ke peringkat 13, menurut laporan pertandingan."],
+sources=[("Inter.it - Dortmund 2-1 Inter","https://www.inter.it/en/news/borussia-dortmund-inter-champions-league-2026-27"),("SuperSport - Beier Late Show Helps Dortmund Sink Inter","https://supersport.com/football/news/42d3d1c2-425e-422a-9fec-c5d5627d1d9f/beier-late-show-helps-dortmund-sink-inter-in-champions-league")]),
+
 ]
 def e(s): return html.escape(str(s),quote=True)
 def layout(title,desc,body,path="",article=False):
@@ -549,7 +580,7 @@ def build():
     f'nasional, bola, ekonomi, cuaca, dan layanan publik. Setiap artikel ditulis ulang secara orisinal dan dilengkapi tautan sumber.</p>{cards}')
     open(os.path.join(ROOT,"index.html"),"w").write(layout(
         f"Berita Viral Hari Ini {DATE}: Nasional, Bola, Ekonomi, Cuaca",
-        "Berita viral Indonesia hari ini 10 Desember 2026: Real Madrid hajar Arsenal 4-2 lewat brace Mbappe, 6 pesilat Mojokerto ditangkap, dan 21 gudang Surabaya terbakar 12 jam.",home))
+        "Berita viral Indonesia hari ini 10 Desember 2026: Dortmund comeback hajar Inter 2-1, Ancol gratis saat Nataru, dan Harbolnas 2026 dimulai target Rp40 triliun.",home))
     tentang=("<article><h1>TENTANG BERITA VIRAL HARI INI</h1><p>Berita Viral Hari Ini merangkum topik yang ramai dicari "
     "masyarakat Indonesia setiap hari, mulai dari berita nasional, sepak bola, ekonomi, cuaca, hingga layanan publik.</p>"
     "<p>Artikel ditulis ulang dengan bahasa sendiri, mengatribusikan klaim kepada sumbernya, dan menyertakan tautan sumber "
